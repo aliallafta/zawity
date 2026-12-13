@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار القياس - الوحدة 1ج</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Global Styles (Navigation, Cards, Colors) -->
+    <link rel="stylesheet" href="../../css/global.css">
+    <!-- Test Specific Styles (Inputs, Grid, Tabs) -->
+    <link rel="stylesheet" href="../../css/test.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <!-- Goes back to the math index page in the same folder -->
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">اختبار القياس - الوحدة 1ج</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('mass', event)">1. الكتلة</button>
+                <button class="tab-btn" onclick="openTab('time', event)">2. قراءة الوقت</button>
+                <button class="tab-btn" onclick="openTab('timetables', event)">3. الجداول الزمنية</button>
+                <button class="tab-btn" onclick="openTab('area', event)">4. المساحة والرسم</button>
+            </div>
+
+            <!-- ==================== SECTION 1: MASS ==================== -->
+            <div id="mass" class="section active">
+                <div class="result-banner" id="res-mass"></div>
+                
+                <div class="question-block">
+                    <div class="q-title">١) اشترى محمد ٢,٥ كغم جزر، وأضاف ١٧٠٠ غم جزر مرة أخرى. احسب ما اشتراه محمد من الجزر بالكيلوغرام.</div>
+                    <div>ما اشتراه محمد = <input type="text" class="inline-input" id="m1" placeholder="..."> كغم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) رتب الأغراض من الأكبر إلى الأصغر (الجزر: ٢,١ كغم، الملفوف: ١٢٠٠ غم، الطماطم: ٢ كغم، الخيار: ٩٠٠ غم).</div>
+                    <div>الترتيب: الجزر، <input type="text" class="inline-input wide" id="m2_1" placeholder="...">، <input type="text" class="inline-input wide" id="m2_2" placeholder="...">، <input type="text" class="inline-input wide" id="m2_3" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) كتلة كيس على ميزان تشير إلى ١,٦ كغم. اكتب الكتلة بالغرام.</div>
+                    <div>كتلة الكيس = <input type="text" class="inline-input wide" id="m3" placeholder="..."> غم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) ضع دائرة حول كتلة الهدية بالغرام (الميزان ١,٤ كغم):</div>
+                    <div class="options-group" data-q="m4">
+                        <div class="mcq-option" data-val="14">١٤</div>
+                        <div class="mcq-option" data-val="140">١٤٠</div>
+                        <div class="mcq-option" data-val="1400">١٤٠٠</div>
+                        <div class="mcq-option" data-val="14000">١٤٠٠٠</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) مع سالم ١ كغم من الدقيق، استخدم منه ١٧٣ غم. ما الكمية المتبقية؟</div>
+                    <div>الكمية المتبقية = <input type="text" class="inline-input wide" id="m5" placeholder="..."> غم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) تحتاج سعاد ١٢,٥ كغم من الطحين، ويُباع في أكياس كتلة الواحد ٢,٥ كغم. كم كيساً تحتاج؟</div>
+                    <div>عدد الأكياس = <input type="text" class="inline-input" id="m6" placeholder="..."> أكياس</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) كتلة محمد ٢٥,٣ كغم. ما كتلته مقربة لأقرب كيلوغرام؟</div>
+                    <div>كتلة محمد = <input type="text" class="inline-input" id="m7" placeholder="..."> كغم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) رتب الكتل الآتية تصاعدياً: ٣٣٢٤ غم، ٣,٢١٥ كغم، ٤,٤ كغم.</div>
+                    <div><input type="text" class="inline-input wide" id="m8_1" placeholder="...">، <input type="text" class="inline-input wide" id="m8_2" placeholder="...">، <input type="text" class="inline-input wide" id="m8_3" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) حول الكتل:</div>
+                    <div>(أ) ٤٠٠ غم = <input type="text" class="inline-input" id="m9a" placeholder="..."> كغم</div>
+                    <div style="margin-top:10px;">(ب) ١,٥ كغم = <input type="text" class="inline-input wide" id="m9b" placeholder="..."> غم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) ضع دائرة حول الكتلة المكافئة لـ ٢ كغم و ٣٥٠ غم:</div>
+                    <div class="options-group" data-q="m10">
+                        <div class="mcq-option" data-val="2.3">٢,٣ كغم</div>
+                        <div class="mcq-option" data-val="2.35">٢,٣٥ كغم</div>
+                        <div class="mcq-option" data-val="2.5">٢,٥ كغم</div>
+                        <div class="mcq-option" data-val="2.53">٢,٥٣ كغم</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١١) لدى شيخة كيس أرز ٣ كغم، استخدمت ٢٥٠٠ غم. احسب المتبقي.</div>
+                    <div>المتبقي = <input type="text" class="inline-input wide" id="m11" placeholder="..."> غم</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٢) ضع دائرة حول الكتلة الأكبر من ٢,٥ كغم:</div>
+                    <div class="options-group" data-q="m12">
+                        <div class="mcq-option" data-val="2.5">٢,٥ كغم</div>
+                        <div class="mcq-option" data-val="250">٢٥٠ غم</div>
+                        <div class="mcq-option" data-val="3000">٣٠٠٠ غم</div>
+                    </div>
+                </div>
+                <button class="action-btn check" onclick="checkSection('mass')">تصحيح إجابات الكتلة ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 2: TIME ==================== -->
+            <div id="time" class="section">
+                <div class="result-banner" id="res-time"></div>
+                
+                <div class="question-block">
+                    <div class="q-title">١) الساعة تشير إلى ١:٣٠. اكتب الزمن بنظام ١٢ ساعة:</div>
+                    <div style="font-size: 3rem; text-align:center;">🕜</div>
+                    <div>الزمن = <input type="text" class="inline-input wide" id="t1" placeholder="..."> صباحاً</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) اكتب الزمن ٤:٣٠ مساءً بنظام ٢٤ ساعة:</div>
+                    <div>الزمن = <input type="text" class="inline-input wide" id="t2" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) الساعة الرقمية تشير إلى 07:10 ص. اكتب الزمن بنظام ٢٤ ساعة:</div>
+                    <div style="font-size: 2rem; background:#000; color:#0f0; text-align:center; padding:10px; border-radius:5px; width:150px; margin:0 auto;">07:10 ص</div>
+                    <div style="margin-top:10px;">الزمن = <input type="text" class="inline-input wide" id="t3" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) يبدأ عمل عبد الله ٧:٣٠ صباحاً وينتهي ١:٣٠ مساءً. كم ساعة يقضي؟</div>
+                    <div class="options-group" data-q="t4">
+                        <div class="mcq-option" data-val="5">٥ ساعات</div>
+                        <div class="mcq-option" data-val="6">٦ ساعات</div>
+                        <div class="mcq-option" data-val="5.5">٥ ساعات ونصف</div>
+                        <div class="mcq-option" data-val="6.5">٦ ساعات ونصف</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) اكتب الأوقات بنظام ١٢ ساعة:</div>
+                    <div>(أ) ٠٧:٣٥ = <input type="text" class="inline-input wide" id="t5a" placeholder="..."> صباحاً</div>
+                    <div style="margin-top:10px;">(ب) ١٤:٠٠ = <input type="text" class="inline-input wide" id="t5b" placeholder="..."> مساءً</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) تقول سلمى: الوقت في الساعة ٢٣:٠٩ هو ١٠:٠٩ صباحاً. هل هذا صحيح؟</div>
+                    <div style="font-size: 2rem; background:#000; color:#0f0; text-align:center; padding:10px; border-radius:5px; width:150px; margin:0 auto;">23:09</div>
+                    <div class="options-group" data-q="t6" style="justify-content:center; margin-top:10px;">
+                        <div class="mcq-option" data-val="yes">صح</div>
+                        <div class="mcq-option" data-val="no">خطأ</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) الساعة تشير إلى ٣:٥٥ مساءً. اكتب الزمن بنظام ٢٤ ساعة.</div>
+                    <div style="font-size: 3rem; text-align:center;">🕒</div>
+                    <div>الزمن = <input type="text" class="inline-input wide" id="t7" placeholder="..."></div>
+                </div>
+                <button class="action-btn check" onclick="checkSection('time')">تصحيح إجابات الوقت ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 3: TIME TABLES ==================== -->
+            <div id="timetables" class="section">
+                <div class="result-banner" id="res-timetables"></div>
+                
+                <div class="question-block">
+                    <div class="q-title">١) أوجد الزمن المحدد لعرض الصقور:</div>
+                    <table>
+                        <tr><th>العرض</th><th>يبدأ</th><th>ينتهي</th></tr>
+                        <tr><td>عرض الصقور</td><td>١٢:٣٠</td><td>١٤:٠٠</td></tr>
+                    </table>
+                    <div style="margin-top:10px;">الزمن = <input type="text" class="inline-input" id="tt1_h" placeholder="..."> ساعة و <input type="text" class="inline-input" id="tt1_m" placeholder="..."> دقيقة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) سيارة انطلقت الساعة ٨:٠٠ واستغرقت الرحلة ساعة و ٤٥ دقيقة. متى تصل؟</div>
+                    <div>الوصول = <input type="text" class="inline-input wide" id="tt2" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) انطلقت سيارة ١٠:٠٠، استغرقت من أ إلى ب ساعة و ٤٥ دقيقة، ومن ب إلى جـ ٢٠ دقيقة. متى تصل إلى جـ؟</div>
+                    <div>الوصول = <input type="text" class="inline-input wide" id="tt3" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) بدأ سعيد واجباته ٥:٠٠ مساءً وانتهى ٦:٣٠ مساءً. كم استغرق؟</div>
+                    <div>الزمن = <input type="text" class="inline-input" id="tt4_h" placeholder="..."> ساعة و <input type="text" class="inline-input" id="tt4_m" placeholder="..."> دقيقة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) انطلقت حافلة ١١:٢١، واستغرقت الرحلة ساعتين و ١٥ دقيقة. أوجد وقت الوصول (٢٤ ساعة).</div>
+                    <div>الوصول = <input type="text" class="inline-input wide" id="tt5" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) خالد يقضي ساعة ونصف في التلفاز، وساعتين و ٢٠ دقيقة في المذاكرة. بكم يزيد وقت المذاكرة؟</div>
+                    <div>الفرق = <input type="text" class="inline-input wide" id="tt6" placeholder="..."> دقيقة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) إطعام الزرافة يبدأ الساعة ١٢:١٥. اكتب الوقت بنظام ١٢ ساعة:</div>
+                    <div>الوقت = <input type="text" class="inline-input wide" id="tt7" placeholder="..."> مساءً</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) بدأ راشد في ٣ أغسطس وانتهى في ٢٩ أغسطس (الأحد). كم أسبوعاً ويوماً درس؟</div>
+                    <div>المدة = <input type="text" class="inline-input" id="tt8_w" placeholder="..."> أسابيع و <input type="text" class="inline-input" id="tt8_d" placeholder="..."> أيام</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) حافلة (مسقط ١٢:٣٢، سناو ١٤:٥٣). كم تستغرق من مسقط إلى سناو؟</div>
+                    <div>الزمن = <input type="text" class="inline-input" id="tt9_h" placeholder="..."> ساعة و <input type="text" class="inline-input" id="tt9_m" placeholder="..."> دقيقة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) كم تستغرق الحافلة من مسقط (٩:١٤) إلى إزكي (١٠:٢٠)؟</div>
+                    <div>الزمن = <input type="text" class="inline-input" id="tt10_h" placeholder="..."> ساعة و <input type="text" class="inline-input" id="tt10_m" placeholder="..."> دقيقة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١١) رحلة من مسقط إلى صور تستغرق ساعتين و٣٠ دقيقة. بدأت ٣:٠٠ مساءً. متى تصل؟</div>
+                    <div>الوصول = <input type="text" class="inline-input wide" id="tt11" placeholder="..."> مساءً</div>
+                </div>
+                <button class="action-btn check" onclick="checkSection('timetables')">تصحيح إجابات الجداول ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 4: AREA & DRAWING ==================== -->
+            <div id="area" class="section">
+                <div class="result-banner" id="res-area"></div>
+                
+                <div class="question-block">
+                    <div class="q-title">١) مستطيل أبعاده ٥م و ٤م. احسب مساحته.</div>
+                    <div>المساحة = <input type="text" class="inline-input" id="a1" placeholder="..."> م²</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) مستطيل يحتوي على ١٠ صفوف من ٦ مربعات. ما مساحته؟</div>
+                    <div>المساحة = <input type="text" class="inline-input" id="a2" placeholder="..."> وحدة مربعة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) مستطيل يحتوي على ٧ صفوف من ٨ مربعات. ما مساحته؟</div>
+                    <div>المساحة = <input type="text" class="inline-input" id="a3" placeholder="..."> وحدة مربعة</div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) طارق: «رسمت مستطيلاً مساحته ٤٥ سم² ويتكون من ٨ صفوف متساوية». هل هذا ممكن؟</div>
+                    <div class="options-group" data-q="a4">
+                        <div class="mcq-option" data-val="yes">صح</div>
+                        <div class="mcq-option" data-val="no">خطأ</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) مستطيل مساحته ٢٠، عدد صفوفه ٥. كم عدد أعمدته؟</div>
+                    <div>عدد الأعمدة = <input type="text" class="inline-input" id="a5_col" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) مستطيل مساحته ٣٦، وطوله يزيد على عرضه بـ ٥. أوجد الطول والعرض.</div>
+                    <div>الطول = <input type="text" class="inline-input" id="a6_l" placeholder="..."> ، العرض = <input type="text" class="inline-input" id="a6_w" placeholder="..."></div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) ارسم مستطيلاً مساحته ١٠ سم² على الشبكة (انقر على المربعات لتلوينها):</div>
+                    <div class="drawing-container">
+                        <div class="grid-board" id="drawing-grid"></div>
+                        <div class="grid-controls">المساحة التي رسمتها: <span id="drawn-area">0</span> سم²</div>
+                    </div>
+                </div>
+                <button class="action-btn check" onclick="checkSection('area')">تصحيح إجابات المساحة ✅</button>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- Load the shared utilities, then the test-specific logic -->
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-unit1.js"></script>
+</body>
+</html>

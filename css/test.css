@@ -1,0 +1,247 @@
+/* ================= TEST VARIABLES ================= */
+:root {
+    --correct: #2ECC71;
+    --wrong: #E74C3C;
+}
+
+/* ================= WORKSHEET CONTAINER ================= */
+.worksheet-container {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 30px;
+    margin-bottom: 50px;
+}
+
+/* ================= TABS NAVIGATION ================= */
+.tabs { 
+    display: flex; 
+    justify-content: center; 
+    gap: 10px; 
+    margin-bottom: 30px; 
+    flex-wrap: wrap; 
+}
+
+.tab-btn {
+    background: #E8EDF2; 
+    border: none; 
+    padding: 12px 25px; 
+    border-radius: 30px;
+    font-family: inherit; 
+    font-size: 1.1rem; 
+    font-weight: bold; 
+    cursor: pointer;
+    transition: 0.3s; 
+    color: #555;
+}
+
+.tab-btn:hover { 
+    background: #D1D9E6; 
+}
+
+.tab-btn.active { 
+    background: var(--primary); 
+    color: white; 
+    box-shadow: 0 4px 10px rgba(74, 144, 226, 0.4); 
+}
+
+/* ================= SECTIONS & QUESTIONS ================= */
+.section { 
+    display: none; 
+    animation: fadeIn 0.5s; 
+}
+
+.section.active { 
+    display: block; 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
+
+.question-block { 
+    margin-bottom: 25px; 
+    padding-bottom: 20px; 
+    border-bottom: 1px dashed #D1D9E6; 
+}
+
+.question-block:last-of-type { 
+    border-bottom: none; 
+}
+
+.q-title { 
+    font-size: 1.15rem; 
+    font-weight: 700; 
+    margin-bottom: 10px; 
+    line-height: 1.6; 
+}
+
+/* ================= INLINE TEXT INPUTS ================= */
+.inline-input {
+    border: none; 
+    border-bottom: 2px solid #888; 
+    background: #F9F9F9;
+    font-family: inherit; 
+    font-size: 1.1rem; 
+    font-weight: bold;
+    text-align: center; 
+    width: 80px; 
+    padding: 5px; 
+    margin: 0 5px; 
+    transition: 0.3s;
+}
+
+.inline-input:focus { 
+    outline: none; 
+    border-bottom-color: var(--primary); 
+    background: #EAF2FC; 
+}
+
+.inline-input.wide { 
+    width: 150px; 
+}
+
+/* Input Validation Colors */
+.inline-input.correct { 
+    border-bottom-color: var(--correct); 
+    background: #E8F8F5; 
+    color: var(--correct); 
+}
+
+.inline-input.wrong { 
+    border-bottom-color: var(--wrong); 
+    background: #FDEDEC; 
+    color: var(--wrong); 
+}
+
+/* ================= MULTIPLE CHOICE (MCQ) ================= */
+.options-group { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+    margin-top: 10px; 
+}
+
+.mcq-option {
+    background: #F0F4F8; 
+    border: 2px solid #D1D9E6; 
+    border-radius: 8px;
+    padding: 8px 15px; 
+    cursor: pointer; 
+    font-size: 1.1rem; 
+    font-weight: bold; 
+    transition: 0.2s; 
+    user-select: none;
+}
+
+.mcq-option:hover { 
+    background: #E1E8F0; 
+}
+
+.mcq-option.selected { 
+    border-color: var(--primary); 
+    background: #EAF2FC; 
+}
+
+.mcq-option.correct { 
+    border-color: var(--correct); 
+    background: #E8F8F5; 
+    color: var(--correct); 
+}
+
+.mcq-option.wrong { 
+    border-color: var(--wrong); 
+    background: #FDEDEC; 
+    color: var(--wrong); 
+}
+
+/* ================= TABLES ================= */
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+    text-align: center; 
+}
+
+th, td { 
+    border: 1px solid #CBD5E0; 
+    padding: 10px; 
+    font-size: 1.1rem; 
+}
+
+th { 
+    background: #F4F7FB; 
+}
+
+/* ================= DRAWING GRID ================= */
+.drawing-container { 
+    text-align: center; 
+    margin-top: 15px; 
+}
+
+.grid-board {
+    display: inline-grid; 
+    grid-template-columns: repeat(10, 30px); 
+    grid-template-rows: repeat(10, 30px);
+    gap: 1px; 
+    background-color: #888; 
+    border: 2px solid #333; 
+    user-select: none;
+}
+
+.grid-cell { 
+    background-color: white; 
+    cursor: crosshair; 
+    transition: background 0.1s; 
+}
+
+.grid-cell.painted { 
+    background-color: var(--primary); 
+}
+
+.grid-controls { 
+    margin-top: 10px; 
+    font-weight: bold; 
+    color: var(--primary); 
+}
+
+/* ================= BUTTONS & RESULTS ================= */
+.action-btn {
+    background: var(--primary); 
+    color: white; 
+    border: none; 
+    border-radius: 8px;
+    padding: 12px 25px; 
+    font-size: 1.2rem; 
+    font-family: inherit; 
+    font-weight: bold;
+    cursor: pointer; 
+    width: 100%; 
+    margin-top: 20px; 
+    transition: 0.3s;
+}
+
+.action-btn:hover { 
+    background: #357ABD; 
+}
+
+.action-btn.check { 
+    background: #2ECC71; 
+}
+
+.action-btn.check:hover { 
+    background: #27AE60; 
+}
+
+.result-banner {
+    display: none; 
+    background: var(--correct); 
+    color: white; 
+    text-align: center;
+    padding: 15px; 
+    border-radius: 8px; 
+    font-size: 1.2rem; 
+    font-weight: bold; 
+    margin-bottom: 20px;
+}
