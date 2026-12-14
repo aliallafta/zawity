@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الانسحاب والانعكاس</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+    
+    <!-- Custom styles for the drawing canvas -->
+    <style>
+        .canvas-container {
+            position: relative;
+            display: inline-block;
+            margin: 15px auto;
+            border: 2px solid #333;
+            background-color: white;
+            touch-action: none; /* Prevents scrolling while drawing on mobile */
+        }
+        canvas {
+            display: block;
+            cursor: crosshair;
+        }
+        .drawing-tools {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .tool-btn {
+            background: #E8EDF2;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: inherit;
+            font-weight: bold;
+            color: #555;
+            transition: 0.2s;
+        }
+        .tool-btn:hover { background: #D1D9E6; color: var(--primary); }
+        .tool-btn.clear { color: var(--wrong); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">تدريبات الانسحاب والانعكاس</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('symbols', event)">1. انعكاس الرموز</button>
+                <button class="tab-btn" onclick="openTab('reflect-shapes', event)">2. انعكاس الأشكال</button>
+                <button class="tab-btn" onclick="openTab('translate-shapes', event)">3. الانسحاب</button>
+            </div>
+
+            <!-- ==================== SECTION 1: SYMBOLS ==================== -->
+            <div id="symbols" class="section active">
+                <div class="result-banner" id="res-symbols"></div>
+                <p class="q-title" style="text-align:center; margin-bottom: 20px;">
+                    إذا تم عكس نمط الرموز في خط المرآة التالي، فاكتب الحروف الدالة على هذه الرموز:
+                </p>
+
+                <div class="question-block" style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 20px;">
+                    <div style="text-align:center;">
+                        <div style="font-size: 3rem;">☕</div>
+                        <div style="margin-top:10px;">كوب = <input type="text" class="inline-input" id="s1" placeholder="..."></div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div style="font-size: 3rem;">🎈</div>
+                        <div style="margin-top:10px;">بالون = <input type="text" class="inline-input" id="s2" placeholder="..."></div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div style="font-size: 3rem;">🐟</div>
+                        <div style="margin-top:10px;">سمكة = <input type="text" class="inline-input" id="s3" placeholder="..."></div>
+                    </div>
+                    <div style="text-align:center;">
+                        <div style="font-size: 3rem;">⭐</div>
+                        <div style="margin-top:10px;">نجمة = <input type="text" class="inline-input" id="s4" placeholder="..."></div>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('symbols')">تصحيح إجابات الرموز ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 2: REFLECT SHAPES ==================== -->
+            <div id="reflect-shapes" class="section">
+                <div class="question-block">
+                    <div class="q-title">١) ارسم انعكاس الشكل التالي حول خط المرآة (الخط الأسود المتقطع):</div>
+                    <div style="text-align: center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-reflect1" width="350" height="350"></canvas>
+                        </div>
+                        <div class="drawing-tools">
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-reflect1')">🗑️ مسح الرسمة</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="question-block">
+                    <div class="q-title">٢) ارسم انعكاس الشكل التالي حول خط المرآة الأفقي:</div>
+                    <div style="text-align: center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-reflect2" width="350" height="350"></canvas>
+                        </div>
+                        <div class="drawing-tools">
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-reflect2')">🗑️ مسح الرسمة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==================== SECTION 3: TRANSLATION ==================== -->
+            <div id="translate-shapes" class="section">
+                <div class="question-block">
+                    <div class="q-title">٣) أزح الشكل بمقدار ٥ مربعات إلى اليسار و ٤ مربعات إلى الأسفل:</div>
+                    <div style="text-align: center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-trans1" width="350" height="350"></canvas>
+                        </div>
+                        <div class="drawing-tools">
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-trans1')">🗑️ مسح الرسمة</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) أزح الشكل بمقدار ٦ مربعات إلى اليمين و ٣ مربعات إلى الأعلى:</div>
+                    <div style="text-align: center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-trans2" width="350" height="350"></canvas>
+                        </div>
+                        <div class="drawing-tools">
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-trans2')">🗑️ مسح الرسمة</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-unit2.js"></script>
+</body>
+</html>

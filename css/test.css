@@ -245,3 +245,31 @@ th {
     font-weight: bold; 
     margin-bottom: 20px;
 }
+
+/* ================= QUESTION IMAGES ================= */
+.question-image {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.question-image img {
+    max-width: 100%;      /* Ensures it doesn't overflow on phones */
+    height: auto;
+    max-height: 250px;    /* Keeps images a reasonable size */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Adds a nice soft shadow */
+}
+
+/* ================= FEEDBACK TEXT ================= */
+.feedback-text {
+    color: #E74C3C;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-right: 10px;
+    display: inline-block;
+    animation: fadeIn 0.3s;
+}
+
+/* For Radio Buttons in Tables */
+.radio-correct { background-color: #E8F8F5 !important; }
+.radio-wrong { background-color: #FDEDEC !important; }
