@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان الدراسات الاجتماعية الشامل</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+    
+    <style>
+        .table-select {
+            width: 100%; padding: 8px; font-family: inherit; font-size: 1rem;
+            border: 1px solid #CBD5E0; border-radius: 5px; text-align: center;
+        }
+        .table-select.correct { border-color: var(--correct); background: #E8F8F5; }
+        .table-select.wrong { border-color: var(--wrong); background: #FDEDEC; }
+        
+        .gps-options img {
+            width: 100px; height: 100px; object-fit: cover;
+            border: 3px solid transparent; border-radius: 8px; cursor: pointer; transition: 0.2s;
+        }
+        .gps-options img:hover { transform: scale(1.05); }
+        .gps-options img.selected { border-color: var(--primary); }
+        .gps-options img.correct { border-color: var(--correct); }
+        .gps-options img.wrong { border-color: var(--wrong); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">امتحان الدراسات الاجتماعية</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('ss2-sec1', event)">أولاً: الأسئلة الموضوعية</button>
+                <button class="tab-btn" onclick="openTab('ss2-sec2', event)">ثانياً: الأسئلة المقالية</button>
+            </div>
+
+            <!-- ==================== SECTION 1: OBJECTIVE (MCQs) ==================== -->
+            <div id="ss2-sec1" class="section active">
+                <div class="result-banner" id="res-ss2-1"></div>
+                <h3>أولاً: الأسئلة الموضوعية (ظلل الإجابة الصحيحة)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">١) الحضارة التي تميزت خرائطها باستخدام الأشكال الهندسية عن خرائط الحضارات الأخرى:</div>
+                    <div class="options-group" data-q="q1">
+                        <div class="mcq-option" data-val="a">الرومانية</div>
+                        <div class="mcq-option" data-val="b">الإسلامية</div>
+                        <div class="mcq-option" data-val="c">الأغريقية</div>
+                        <div class="mcq-option" data-val="d">المصرية</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) من خلال الخريطة المقابلة، الجهة الجغرافية التي يشير إليها الرمز (سهم) في الخريطة:</div>
+                    <div class="question-image"><img src="../../images/ss2-map1.png" alt="خريطة"></div>
+                    <div class="options-group" data-q="q2">
+                        <div class="mcq-option" data-val="a">الشرق</div>
+                        <div class="mcq-option" data-val="b">الغرب</div>
+                        <div class="mcq-option" data-val="c">الشمال</div>
+                        <div class="mcq-option" data-val="d">الجنوب</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) الرمز الذي يشير لموقع المدينة العُمانية التي اتخذها الفرس قاعدة لهم قبيل مجيء مالك بن فهم:</div>
+                    <div class="question-image"><img src="../../images/ss2-map1.png" alt="خريطة"></div>
+                    <div class="options-group" data-q="q3">
+                        <div class="mcq-option" data-val="a">أ</div>
+                        <div class="mcq-option" data-val="b">ب</div>
+                        <div class="mcq-option" data-val="c">ج</div>
+                        <div class="mcq-option" data-val="d">د</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) عدد دوائر العرض التي تقع شمال دائرة الاستواء:</div>
+                    <div class="options-group" data-q="q4">
+                        <div class="mcq-option" data-val="a">٣٦٠</div>
+                        <div class="mcq-option" data-val="b">١٨٠</div>
+                        <div class="mcq-option" data-val="c">٩٠</div>
+                        <div class="mcq-option" data-val="d">٤٥</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) الفئة المجتمعية المستهدفة من مؤسسة عهد:</div>
+                    <div class="options-group" data-q="q5">
+                        <div class="mcq-option" data-val="a">الموظفي القطاع الخاص</div>
+                        <div class="mcq-option" data-val="b">طلبة الجامعات</div>
+                        <div class="mcq-option" data-val="c">رجال الأعمال</div>
+                        <div class="mcq-option" data-val="d">المسنين والأيتام</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) من خلال الخريطة أمامك، رمز المنطقة الجغرافية التي يتقدم فيها التوقيت الزمني عن المنطقة المشار إليها بالرقم (١):</div>
+                    <div class="question-image"><img src="../../images/ss2-map2.png" alt="خريطة التوقيت"></div>
+                    <div class="options-group" data-q="q6">
+                        <div class="mcq-option" data-val="a">أ</div>
+                        <div class="mcq-option" data-val="b">ب</div>
+                        <div class="mcq-option" data-val="c">ج</div>
+                        <div class="mcq-option" data-val="d">د</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) الجدول الصحيح لإحداثيات الموقع المشار إليه بالرمز (•) في الخريطة (٢٣ جنوباً، ٤٠ غرباً):</div>
+                    <div style="text-align:center; margin-bottom: 10px;">
+                        <p>خط العرض = <input type="text" class="inline-input wide" id="q7_lat" placeholder="..."> </p>
+                        <p>خط الطول = <input type="text" class="inline-input wide" id="q7_long" placeholder="..."> </p>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) الديانة الأكثر شيوعا في شبه الجزيرة العربية قبل الإسلام والتي يُعبر عنها الشكل المقابل:</div>
+                    <div class="question-image"><img src="../../images/ss2-kaaba.png" alt="الكعبة"></div>
+                    <div class="options-group" data-q="q8">
+                        <div class="mcq-option" data-val="a">النصرانية</div>
+                        <div class="mcq-option" data-val="b">اليهودية</div>
+                        <div class="mcq-option" data-val="c">الوثنية</div>
+                        <div class="mcq-option" data-val="d">الحنيفية</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) المنطقة التي حكمتها قريش وكانت نموذجًا لأنظمة الحُكم القبلي:</div>
+                    <div class="options-group" data-q="q9">
+                        <div class="mcq-option" data-val="a">مكة</div>
+                        <div class="mcq-option" data-val="b">بلاد الشام</div>
+                        <div class="mcq-option" data-val="c">اليمن</div>
+                        <div class="mcq-option" data-val="d">عُمان</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) المحافظة العُمانية التي يوجد فيها فلج مالك:</div>
+                    <div class="options-group" data-q="q10">
+                        <div class="mcq-option" data-val="a">البريمي</div>
+                        <div class="mcq-option" data-val="b">الداخلية</div>
+                        <div class="mcq-option" data-val="c">مسقط</div>
+                        <div class="mcq-option" data-val="d">ظفار</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١١) المنظمة الدولية التي أدرجت في قائمتها الشخصيات العُمانية المؤثرة عالميًا:</div>
+                    <div class="options-group" data-q="q11">
+                        <div class="mcq-option" data-val="a">الألكسو</div>
+                        <div class="mcq-option" data-val="b">اليونسكو</div>
+                        <div class="mcq-option" data-val="c">الفاو</div>
+                        <div class="mcq-option" data-val="d">اليونيسف</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٢) الشكل الذي يُعبر عن الموقع الذي يعطي نتائج أكثر دقة لجهاز تحديد المواقع العالمي:</div>
+                    <div class="options-group gps-options" data-q="q12" style="justify-content: center;">
+                        <img src="../../images/ss2-gps1.png" data-val="1" alt="صحراء">
+                        <img src="../../images/ss2-gps2.png" data-val="2" alt="جبال">
+                        <img src="../../images/ss2-gps3.png" data-val="3" alt="غابة">
+                        <img src="../../images/ss2-gps4.png" data-val="4" alt="مدينة">
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss2-1')">تصحيح الأسئلة الموضوعية ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 2: ESSAYS ==================== -->
+            <div id="ss2-sec2" class="section">
+                <div class="result-banner" id="res-ss2-2"></div>
+
+                <div class="question-block">
+                    <div class="q-title">١٣-أ) ١- اذكر أحد العوامل التي أسهمت في تطور علم الخرائط عند المسلمين:</div>
+                    <input type="text" class="inline-input" id="q13a1" style="width: 100%;" placeholder="...">
+                    
+                    <div style="margin-top: 15px; margin-bottom: 10px;">٢- لخطوط الطول أهمية كبيرة في حياتنا اليومية. دلل على ذلك:</div>
+                    <input type="text" class="inline-input" id="q13a2" style="width: 100%;" placeholder="...">
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٣-ب) أكمل المخطط الآتي بما يناسبه من الكلمات (التجارة - غزل النسيج - الرعي):</div>
+                    <div class="question-image"><img src="../../images/ss2-chart.png" alt="مخطط الأنشطة الاقتصادية"></div>
+                    <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 15px;">
+                        <div>الصناعة: <input type="text" class="inline-input wide" id="q13b1" placeholder="..."></div>
+                        <div>المربع الثاني (يمين): <input type="text" class="inline-input wide" id="q13b2" placeholder="..."></div>
+                        <div>المربع الرابع (تحت): <input type="text" class="inline-input wide" id="q13b3" placeholder="..."></div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٣-ج) اكتب المصطلح المناسب:</div>
+                    <table>
+                        <tr><th>العبارة</th><th>المصطلح</th></tr>
+                        <tr>
+                            <td>١- موقع المكان بالنسبة لخطوط الطول ودوائر العرض.</td>
+                            <td><input type="text" class="inline-input wide" id="q13c1" placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td>٢- شعور الفرد بالحب تجاه وطنه فيعمل على خدمته وبنائه.</td>
+                            <td><input type="text" class="inline-input wide" id="q13c2" placeholder="..."></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٤-أ) اقرأ النص وأجب: (هاجرت بعض القبائل العربية... بسبب الصراعات والحروب... ومنها قبيلة الأزد بقيادة مالك بن فهم... واجه الفرس في سلوت...)</div>
+                    <p>١- علل: هجرة القبائل العربية إلى عُمان: <input type="text" class="inline-input" id="q14a1" style="width: 80%;" placeholder="..."></p>
+                    <p>٢- استخرج من النص إحدى القبائل العربية المهاجرة: <input type="text" class="inline-input" id="q14a2" style="width: 80%;" placeholder="..."></p>
+                    <p>٣- سمَّ المعركة التي استطاع فيها مالك بن فهم هزيمة الفرس: <input type="text" class="inline-input" id="q14a3" style="width: 80%;" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٤-ب) من خلال الخريطة، استخرج الرقم الذي يشير للعنصر المستخدم في معرفة:</div>
+                    <div class="question-image"><img src="../../images/ss2-scale.png" alt="خريطة"></div>
+                    <p>١- القياسات على الخريطة وما يقابلها في الطبيعة: <input type="text" class="inline-input" id="q14b1" placeholder="..."></p>
+                    <p>٢- موضوع الخريطة: <input type="text" class="inline-input" id="q14b2" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٤-ج) انسب الصفات/الأعمال في الجدول إلى الشخصيات:</div>
+                    <table>
+                        <tr><th>الصفات / الأعمال</th><th>الشخصية</th></tr>
+                        <tr>
+                            <td>خطيب عُماني عاش قبل الإسلام وكان مشهورا بالفصاحة والبلاغة</td>
+                            <td><input type="text" class="inline-input wide" id="q14c1" placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td>أحد قادة معركة سلوت، تولى حكم عُمان بعد وفاة أبيه</td>
+                            <td><input type="text" class="inline-input wide" id="q14c2" placeholder="..."></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٥-أ) انقل أرقام الإحداثيات الجغرافية الآتية في أماكنها الصحيحة:</div>
+                    <div class="question-image"><img src="../../images/ss2-coords.png" alt="خريطة إحداثيات"></div>
+                    <p>١- (١٠ شرقًا و ٣٧ جنوبًا) -> الموقع <input type="text" class="inline-input" id="q15a1" placeholder="..."></p>
+                    <p>٢- (٢٠ شرقًا و ٣٤ جنوبًا) -> الموقع <input type="text" class="inline-input" id="q15a2" placeholder="..."></p>
+                    <p>٣- (١٧ غربًا و ٢٠ شمالًا) -> الموقع <input type="text" class="inline-input" id="q15a3" placeholder="..."></p>
+                    <p>٤- (٥١ شرقًا و ١٠ شمالًا) -> الموقع <input type="text" class="inline-input" id="q15a4" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٥-ب) رتب الأحداث التاريخية من الأقدم إلى الأحدث (١، ٢، ٣):</div>
+                    <p>( <input type="text" class="inline-input" id="q15b1" style="width: 50px;"> ) هجرة مالك بن فهم وقومه إلى عُمان.</p>
+                    <p>( <input type="text" class="inline-input" id="q15b2" style="width: 50px;"> ) سكن قبائل العماليق عُمان.</p>
+                    <p>( <input type="text" class="inline-input" id="q15b3" style="width: 50px;"> ) نجدة هناءة بن مالك لأخيه سُلِيمة في كرمان.</p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٥-ج) الشكل المقابل يوضح أحد المنجزات الوطنية، ما دورك في الحفاظ على هذا المنجز؟</div>
+                    <div class="question-image"><img src="../../images/ss2-building.png" alt="منجز وطني"></div>
+                    <textarea class="inline-input" id="q15c" style="width: 100%; height: 60px; text-align: right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٦-أ) خريطة المناطق الحرارية:</div>
+                    <div class="question-image"><img src="../../images/ss2-heatzones.png" alt="مناطق حرارية"></div>
+                    <p>١- ما الرقم الذي يشير إلى المنطقة الحارة؟ <input type="text" class="inline-input" id="q16a1" placeholder="..."></p>
+                    <p>٢- اكتب المنطقتين (الباردة - المعتدلة) في موقعهما:</p>
+                    <p>المنطقة الباردة = <input type="text" class="inline-input" id="q16a2" placeholder="..."></p>
+                    <p>المنطقة المعتدلة = <input type="text" class="inline-input" id="q16a3" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٦-ب) اكتب أسفل كل شكل ما يناسبه من مظاهر الولاء والانتماء:</div>
+                    <div style="display: flex; gap: 20px; justify-content: center;">
+                        <div style="text-align: center;">
+                            <img src="../../images/ss2-volunteer.png" style="width: 120px; border-radius: 8px;">
+                            <br><input type="text" class="inline-input wide" id="q16b1" placeholder="..." style="margin-top: 10px;">
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="../../images/ss2-defense.png" style="width: 120px; border-radius: 8px;">
+                            <br><input type="text" class="inline-input wide" id="q16b2" placeholder="..." style="margin-top: 10px;">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٦-ج) اقترح التصرف الصحيح أمام كل موقف:</div>
+                    <table>
+                        <tr><th>الموقف</th><th>التصرف الصحيح</th></tr>
+                        <tr>
+                            <td>شاهدت مجموعة من الطلاب يقومون بتكسير حديقة المدرسة</td>
+                            <td><input type="text" class="inline-input wide" id="q16c1" placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td>ينظم فريق قريتك حملة تنظيف لطرق القرية</td>
+                            <td><input type="text" class="inline-input wide" id="q16c2" placeholder="..."></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss2-2')">تصحيح الأسئلة المقالية ✅</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-social-unit2.js"></script>
+</body>
+</html>
