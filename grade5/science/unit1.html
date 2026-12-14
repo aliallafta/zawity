@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان العلوم - الصف الخامس</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+
+    <style>
+        .table-select {
+            width: 100%; padding: 8px; font-family: inherit; font-size: 1rem;
+            border: 1px solid #CBD5E0; border-radius: 5px; text-align: center;
+        }
+        .table-select.correct { border-color: var(--correct); background: #E8F8F5; }
+        .table-select.wrong { border-color: var(--wrong); background: #FDEDEC; }
+
+        .canvas-container {
+            display: inline-block; border: 2px solid #333; background: white; margin: 10px auto;
+            touch-action: none;
+        }
+        canvas { display: block; cursor: crosshair; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">امتحان مادة العلوم - الفصل الدراسي الأول</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('sci-sec1', event)">1. الثمار والبذور</button>
+                <button class="tab-btn" onclick="openTab('sci-sec2', event)">2. انتشار البذور</button>
+                <button class="tab-btn" onclick="openTab('sci-sec3', event)">3. التكاثر في النبات</button>
+                <button class="tab-btn" onclick="openTab('sci-sec4', event)">4. الماء وتغيرات حالته</button>
+            </div>
+
+            <!-- ==================== SECTION 1 ==================== -->
+            <div id="sci-sec1" class="section active">
+                <div class="result-banner" id="res-sci-1"></div>
+
+                <div class="question-block">
+                    <div class="q-title">١) يُبين الشكل المقابل ثمرة تفاح. ماذا يسمى الجزء المشار إليه بالرمز (أ)؟</div>
+                    <div class="question-image"><img src="../../images/sci-q1-apple.png" alt="ثمرة تفاح"></div>
+                    <div class="options-group" data-q="s1q1">
+                        <div class="mcq-option" data-val="a">القشرة</div>
+                        <div class="mcq-option" data-val="b">الزهرة</div>
+                        <div class="mcq-option" data-val="c">البذرة</div>
+                        <div class="mcq-option" data-val="d">اللب</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) يُبين الشكل المقابل أجزاء البذرة. صل بين الجزء من البذرة ووظيفته:</div>
+                    <div class="question-image"><img src="../../images/sci-q2-seed.png" alt="أجزاء البذرة"></div>
+                    <table>
+                        <tr><th>الوظيفة</th><th>الجزء من البذرة</th></tr>
+                        <tr>
+                            <td>يحمي البذرة</td>
+                            <td>
+                                <select class="table-select" id="s1q2_1">
+                                    <option value="">-- اختر --</option>
+                                    <option value="qishra">القشرة</option>
+                                    <option value="ghitha">الغذاء المخزون</option>
+                                    <option value="janeen">الجنين</option>
+                                    <option value="famil">الحامل / الرباط</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>يربط البذرة بالثمرة</td>
+                            <td>
+                                <select class="table-select" id="s1q2_2">
+                                    <option value="">-- اختر --</option>
+                                    <option value="qishra">القشرة</option>
+                                    <option value="ghitha">الغذاء المخزون</option>
+                                    <option value="janeen">الجنين</option>
+                                    <option value="famil">الحامل / الرباط</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>يمنح البذرة الطاقة للنمو</td>
+                            <td>
+                                <select class="table-select" id="s1q2_3">
+                                    <option value="">-- اختر --</option>
+                                    <option value="qishra">القشرة</option>
+                                    <option value="ghitha">الغذاء المخزون</option>
+                                    <option value="janeen">الجنين</option>
+                                    <option value="famil">الحامل / الرباط</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>ينمو ليصبح نباتاً جديداً</td>
+                            <td>
+                                <select class="table-select" id="s1q2_4">
+                                    <option value="">-- اختر --</option>
+                                    <option value="qishra">القشرة</option>
+                                    <option value="ghitha">الغذاء المخزون</option>
+                                    <option value="janeen">الجنين</option>
+                                    <option value="famil">الحامل / الرباط</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) يُبين الشكل المقابل أحد مراحل إنبات البذور.</div>
+                    <div class="question-image"><img src="../../images/sci-q3-germination.png" alt="إنبات البذور"></div>
+
+                    <p>أ. ما الظروف الملائمة لكي تبدأ البذرة في الإنبات؟</p>
+                    <div class="options-group" data-q="s1q3a">
+                        <div class="mcq-option" data-val="a">الماء والضوء</div>
+                        <div class="mcq-option" data-val="b">الدفء والضوء</div>
+                        <div class="mcq-option" data-val="c">الهواء والضوء</div>
+                        <div class="mcq-option" data-val="d">الماء والدفء</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ب. صف التغير الذي يحدث للبذرة في هذه المرحلة:</p>
+                    <textarea class="inline-input" id="s1q3b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+
+                    <p style="margin-top:12px;">ج. فسر أهمية نمو الجذور في بداية مراحل الإنبات:</p>
+                    <textarea class="inline-input" id="s1q3c" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) يُبين التمثيل البياني الآتي عدد البذور لأربعة أنواع مختلفة من الثمار (A) و(B) و(C) و(D).</div>
+                    <div class="question-image"><img src="../../images/sci-q4-chart.png" alt="تمثيل بياني"></div>
+
+                    <p>أ. كم عدد البذور في الثمرة (A)؟ <input type="text" class="inline-input" id="s1q4a" placeholder="..."></p>
+
+                    <p style="margin-top:10px;">ب. ما رمز الثمرة التي تحتوي على أكبر عدد من البذور؟</p>
+                    <div class="options-group" data-q="s1q4b" style="justify-content:center;">
+                        <div class="mcq-option" data-val="a">A</div>
+                        <div class="mcq-option" data-val="b">B</div>
+                        <div class="mcq-option" data-val="c">C</div>
+                        <div class="mcq-option" data-val="d">D</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ج. ارسم عموداً على التمثيل البياني لثمرة (E) عدد بذورها (٥) بذور:</p>
+                    <div style="text-align:center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-sci-q4" width="350" height="250"></canvas>
+                        </div>
+                        <div>
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-sci-q4')" style="background:#FDEDEC;color:#E74C3C;border:none;padding:8px 15px;border-radius:5px;cursor:pointer;font-weight:bold;font-family:inherit;">🗑️ مسح الرسم</button>
+                        </div>
+                        <p style="font-size:0.9rem;color:#718096;margin-top:8px;">(سيتم تقييم الرسم يدوياً — واكتب القيمة أدناه)</p>
+                    </div>
+                    <p>ارتفاع عمود الثمرة (E) = <input type="text" class="inline-input" id="s1q4c" placeholder="..."> بذرة</p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) لماذا تحتاج النباتات إلى الطاقة الضوئية؟</div>
+                    <textarea class="inline-input" id="s1q5" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) ما البديل الصحيح الذي ينطبق على جميع الأزهار؟</div>
+                    <div class="options-group" data-q="s1q6">
+                        <div class="mcq-option" data-val="a">ألوانها زاهية</div>
+                        <div class="mcq-option" data-val="b">لها رائحة</div>
+                        <div class="mcq-option" data-val="c">لها حجم وشكل واحد</div>
+                        <div class="mcq-option" data-val="d">تساعد على التكاثر</div>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('sci-1')">تصحيح القسم الأول ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 2 ==================== -->
+            <div id="sci-sec2" class="section">
+                <div class="result-banner" id="res-sci-2"></div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) أكمل الجدول الآتي بكتابة طريقة انتشار البذور الموضحة:</div>
+                    <table>
+                        <tr><th>شكل البذور</th><th>طريقة الانتشار</th></tr>
+                        <tr>
+                            <td style="text-align:center;"><img src="../../images/sci-q7-burr.png" style="width:140px;border-radius:8px;"></td>
+                            <td>
+                                <select class="table-select" id="s2q7_1">
+                                    <option value="">-- اختر --</option>
+                                    <option value="wind">الرياح</option>
+                                    <option value="water">الماء</option>
+                                    <option value="animal">الالتصاق بفرو الحيوانات</option>
+                                    <option value="bird">الطيور (أكل الثمار)</option>
+                                    <option value="self">الانتشار الذاتي</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="text-align:center;"><img src="../../images/sci-q7-dandelion.png" style="width:140px;border-radius:8px;"></td>
+                            <td>
+                                <select class="table-select" id="s2q7_2">
+                                    <option value="">-- اختر --</option>
+                                    <option value="wind">الرياح</option>
+                                    <option value="water">الماء</option>
+                                    <option value="animal">الالتصاق بفرو الحيوانات</option>
+                                    <option value="bird">الطيور (أكل الثمار)</option>
+                                    <option value="self">الانتشار الذاتي</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) فسر: البذور التي تنشرها الطيور تنمو بشكل أفضل من البذور المتروكة على النبات نفسه.</div>
+                    <textarea class="inline-input" id="s2q8" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) ضع علامة (✓) أمام ما يناسبها من العبارات:</div>
+
+                    <p>أ) في عملية التلقيح ينتقل حبوب اللقاح من المتك إلى الميسم.</p>
+                    <div class="options-group" data-q="s2q9a">
+                        <div class="mcq-option" data-val="true">صح</div>
+                        <div class="mcq-option" data-val="false">خطأ</div>
+                    </div>
+
+                    <p style="margin-top:12px;">ب) تتكون البذور بعد اتحاد حبوب اللقاح مع البويضات.</p>
+                    <div class="options-group" data-q="s2q9b">
+                        <div class="mcq-option" data-val="true">صح</div>
+                        <div class="mcq-option" data-val="false">خطأ</div>
+                    </div>
+
+                    <p style="margin-top:12px;">ج) بعد الإخصاب تنمو البتلات والأسدية.</p>
+                    <div class="options-group" data-q="s2q9c">
+                        <div class="mcq-option" data-val="true">صح</div>
+                        <div class="mcq-option" data-val="false">خطأ</div>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('sci-2')">تصحيح القسم الثاني ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 3 ==================== -->
+            <div id="sci-sec3" class="section">
+                <div class="result-banner" id="res-sci-3"></div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) ظلل البديل الذي يمثل عضو التكاثر في الزهرة الموضحة في الشكل المقابل:</div>
+                    <div class="question-image"><img src="../../images/sci-q10-flower.png" alt="الزهرة"></div>
+                    <div class="options-group" data-q="s3q10" style="flex-direction:column;align-items:stretch;">
+                        <div class="mcq-option" data-val="a">عضو تكاثر أنثوي — يحتوي على مبيض وميسم</div>
+                        <div class="mcq-option" data-val="b">عضو تكاثر أنثوي — يحتوي على متك وخيط</div>
+                        <div class="mcq-option" data-val="c">عضو تكاثر ذكري — يحتوي على مبيض وميسم</div>
+                        <div class="mcq-option" data-val="d">عضو تكاثر ذكري — يحتوي على متك وخيط</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١١) سجل طلبة الصف الخامس عدد المرات التي وقفت فيها الحشرات على أزهار حديقة المدرسة لتلقيحها خلال عشر دقائق:</div>
+                    <table>
+                        <tr><th>الحشرات</th><th>عدد مرات الوقوف</th></tr>
+                        <tr><td>النحل</td><td>١٤</td></tr>
+                        <tr><td>الفراشات</td><td>٥</td></tr>
+                        <tr><td>الخنافس</td><td>٢</td></tr>
+                    </table>
+
+                    <p style="margin-top:12px;">أ. مثّل بيانياً بالأعمدة العلاقة بين الحشرات وعدد مرات الوقوف:</p>
+                    <div style="text-align:center;">
+                        <div class="canvas-container">
+                            <canvas id="canvas-sci-q11" width="380" height="260"></canvas>
+                        </div>
+                        <div>
+                            <button class="tool-btn clear" onclick="clearCanvas('canvas-sci-q11')" style="background:#FDEDEC;color:#E74C3C;border:none;padding:8px 15px;border-radius:5px;cursor:pointer;font-weight:bold;font-family:inherit;">🗑️ مسح الرسم</button>
+                        </div>
+                        <p style="font-size:0.9rem;color:#718096;margin-top:8px;">(سيتم تقييم الرسم يدوياً)</p>
+                    </div>
+
+                    <p style="margin-top:10px;">ب. ماذا تتوقع أن يحدث إذا قلّ عدد النحل في حديقة المدرسة؟</p>
+                    <textarea class="inline-input" id="s3q11b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٢) يُبين الشكل المقابل تركيب الزهرة.</div>
+                    <div class="question-image"><img src="../../images/sci-q12-flower.png" alt="تركيب الزهرة"></div>
+
+                    <p>أ. ما البديل الصحيح الذي يصف الزهرة الموضحة في الشكل المقابل؟</p>
+                    <div class="options-group" data-q="s3q12a">
+                        <div class="mcq-option" data-val="a">زاهية وتنتج رحيق</div>
+                        <div class="mcq-option" data-val="b">غير زاهية وبدون رائحة</div>
+                        <div class="mcq-option" data-val="c">غير زاهية ولا تنتج رحيق</div>
+                        <div class="mcq-option" data-val="d">بدون رائحة ولا تحتوي على بتلات</div>
+                    </div>
+
+                    <p style="margin-top:12px;">ب. ماذا سيحدث للجزء (أ) بعد إخصاب الزهرة؟</p>
+                    <textarea class="inline-input" id="s3q12b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٣) صل بين مرحلة دورة حياة نبات تباع الشمس واسم العملية:</div>
+                    <table>
+                        <tr><th>الصورة</th><th>اسم العملية</th></tr>
+                        <tr>
+                            <td style="text-align:center;"><img src="../../images/sci-q13-flower.png" style="width:110px;border-radius:8px;"></td>
+                            <td>
+                                <select class="table-select" id="s3q13_1">
+                                    <option value="">-- اختر --</option>
+                                    <option value="numuw">النمو</option>
+                                    <option value="inbat">الإنبات</option>
+                                    <option value="intishar">انتشار البذور</option>
+                                    <option value="talqeeh">التلقيح</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="text-align:center;"><img src="../../images/sci-q13-seed.png" style="width:110px;border-radius:8px;"></td>
+                            <td>
+                                <select class="table-select" id="s3q13_2">
+                                    <option value="">-- اختر --</option>
+                                    <option value="numuw">النمو</option>
+                                    <option value="inbat">الإنبات</option>
+                                    <option value="intishar">انتشار البذور</option>
+                                    <option value="talqeeh">التلقيح</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="text-align:center;"><img src="../../images/sci-q13-plant.png" style="width:110px;border-radius:8px;"></td>
+                            <td>
+                                <select class="table-select" id="s3q13_3">
+                                    <option value="">-- اختر --</option>
+                                    <option value="numuw">النمو</option>
+                                    <option value="inbat">الإنبات</option>
+                                    <option value="intishar">انتشار البذور</option>
+                                    <option value="talqeeh">التلقيح</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('sci-3')">تصحيح القسم الثالث ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 4 ==================== -->
+            <div id="sci-sec4" class="section">
+                <div class="result-banner" id="res-sci-4"></div>
+
+                <div class="question-block">
+                    <div class="q-title">١٤) ما اليوم الذي ستجف فيه الملابس بشكل أسرع؟</div>
+                    <div class="options-group" data-q="s4q14">
+                        <div class="mcq-option" data-val="a">غائم</div>
+                        <div class="mcq-option" data-val="b">مشمس</div>
+                        <div class="mcq-option" data-val="c">غائم وعاصف</div>
+                        <div class="mcq-option" data-val="d">مشمس وعاصف</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٥) لماذا يشعر الشخص في الشكل المقابل بالبرودة بعد فترة من ممارسته للرياضة؟</div>
+                    <div class="question-image"><img src="../../images/sci-q15-runner.png" alt="شخص يمارس الرياضة"></div>
+                    <textarea class="inline-input" id="s4q15" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٦) يُبين الشكل المقابل تكون قطرات ماء على السطح الخارجي للكأس.</div>
+                    <div class="question-image"><img src="../../images/sci-q16-glass.png" alt="كأس وقطرات ماء"></div>
+
+                    <p>أ. ما عكس العملية التي تسببت في تكون قطرات الماء؟</p>
+                    <div class="options-group" data-q="s4q16a">
+                        <div class="mcq-option" data-val="a">تبخر</div>
+                        <div class="mcq-option" data-val="b">انصهار</div>
+                        <div class="mcq-option" data-val="c">تكثيف</div>
+                        <div class="mcq-option" data-val="d">تجمد</div>
+                    </div>
+
+                    <p style="margin-top:12px;">ب. من أين أتت قطرات الماء التي على السطح الخارجي للكأس؟</p>
+                    <textarea class="inline-input" id="s4q16b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٧) استقصاء تبخر الماء من محلول ملحي تم تحضيره بإذابة الملح في الماء، ثم وضع الإناء في الخارج تحت أشعة الشمس لمدة يومين.</div>
+                    <div class="question-image"><img src="../../images/sci-q17-salt.png" alt="محلول ملحي"></div>
+
+                    <p>أ. سمّ المواد المكونة للمحلول الملحي:</p>
+                    <p>المادة المذابة: <input type="text" class="inline-input wide" id="s4q17a1" placeholder="..."></p>
+                    <p style="margin-top:8px;">المادة المذيبة: <input type="text" class="inline-input wide" id="s4q17a2" placeholder="..."></p>
+
+                    <p style="margin-top:12px;">ب. ماذا سيحدث بعد مرور يومين لكل من الماء والملح؟</p>
+                    <p>الماء: <input type="text" class="inline-input wide" id="s4q17b1" placeholder="..."></p>
+                    <p style="margin-top:8px;">الملح: <input type="text" class="inline-input wide" id="s4q17b2" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٨) وُضعت كمية متساوية من الماء في كل من الوعاءين (١) و(٢) تحت أشعة الشمس.</div>
+                    <div class="question-image"><img src="../../images/sci-q18-containers.png" alt="وعاءان"></div>
+
+                    <p>أي الوعاءين سيتبخر منه كمية أكبر من الماء؟</p>
+                    <div class="options-group" data-q="s4q18" style="justify-content:center;">
+                        <div class="mcq-option" data-val="a">الوعاء (١)</div>
+                        <div class="mcq-option" data-val="b">الوعاء (٢)</div>
+                    </div>
+
+                    <p style="margin-top:12px;">فسر إجابتك:</p>
+                    <textarea class="inline-input" id="s4q18b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٩) يُبين الشكل المقابل تغيرات حالات الماء النقي حيث وُضع ثلج في الكأس (١) وماء في الكأس (٢) عند تعرضهما للحرارة.</div>
+                    <div class="question-image"><img src="../../images/sci-q19-beakers.png" alt="كأسان"></div>
+
+                    <p>أ. ما درجة الحرارة السيليزية التي يسجلها الثرمومتر في الكأس رقم (٢)؟</p>
+                    <div class="options-group" data-q="s4q19a">
+                        <div class="mcq-option" data-val="a">٣٠</div>
+                        <div class="mcq-option" data-val="b">٠</div>
+                        <div class="mcq-option" data-val="c">١٠٠</div>
+                        <div class="mcq-option" data-val="d">٥٠</div>
+                    </div>
+
+                    <p style="margin-top:12px;">ب. أكمل الجدول أدناه:</p>
+                    <table>
+                        <tr><th>رقم الكأس</th><th>اسم العملية</th><th>الطاقة الحرارية (اكتساب/فقد)</th></tr>
+                        <tr>
+                            <td>١</td>
+                            <td>انصهار</td>
+                            <td>
+                                <select class="table-select" id="s4q19b1">
+                                    <option value="">-- اختر --</option>
+                                    <option value="gain">اكتساب</option>
+                                    <option value="lose">فقد</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>٢</td>
+                            <td>
+                                <select class="table-select" id="s4q19b2">
+                                    <option value="">-- اختر --</option>
+                                    <option value="tabakhur">تبخر (غليان)</option>
+                                    <option value="takathuf">تكثيف</option>
+                                    <option value="tajamud">تجمد</option>
+                                    <option value="insihar">انصهار</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="table-select" id="s4q19b3">
+                                    <option value="">-- اختر --</option>
+                                    <option value="gain">اكتساب</option>
+                                    <option value="lose">فقد</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+			<div class="question-block">
+    <div class="q-title">٢٠) يُبين الشكل المقابل دورة الماء في الطبيعة. أكمل الجدول الآتي بكتابة الرقم المناسب أمام كل عبارة:</div>
+    <div class="question-image">
+        <img src="../../images/sci-q20-watercycle.png" alt="دورة الماء في الطبيعة">
+    </div>
+
+    <table>
+        <tr><th>العبارة</th><th>الرقم</th></tr>
+        <tr>
+            <td>تحدث عندها عملية التكثيف</td>
+            <td><input type="text" class="inline-input" id="s4q20_1" placeholder="..."></td>
+        </tr>
+        <tr>
+            <td>عملية تحتاج إلى الطاقة الحرارية</td>
+            <td><input type="text" class="inline-input" id="s4q20_2" placeholder="..."></td>
+        </tr>
+        <tr>
+            <td>يهطل المطر وتتساقط الثلوج</td>
+            <td><input type="text" class="inline-input" id="s4q20_3" placeholder="..."></td>
+        </tr>
+    </table>
+</div>
+
+<div class="question-block">
+    <div class="q-title">٢١) أكمل ما يلي:</div>
+
+    <p>أ. سائل + حرارة ← <input type="text" class="inline-input wide" id="s4q21a" placeholder="..."></p>
+
+    <p style="margin-top:12px;">ب. <input type="text" class="inline-input wide" id="s4q21b1" placeholder="..."> + حرارة ← <input type="text" class="inline-input wide" id="s4q21b2" placeholder="..."></p>
+</div>
+                <button class="action-btn check" onclick="checkSection('sci-4')">تصحيح القسم الرابع ✅</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-science-unit1.js"></script>
+</body>
+</html>
