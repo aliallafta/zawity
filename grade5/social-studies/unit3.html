@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان نهاية الفصل الثاني - الدراسات الاجتماعية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+    
+    <style>
+        .table-select {
+            width: 100%; padding: 8px; font-family: inherit; font-size: 1rem;
+            border: 1px solid #CBD5E0; border-radius: 5px; text-align: center;
+        }
+        .table-select.correct { border-color: var(--correct); background: #E8F8F5; }
+        .table-select.wrong { border-color: var(--wrong); background: #FDEDEC; }
+        .symbol-option {
+            font-size: 2rem; padding: 10px 25px; background: #F0F4F8;
+            border: 2px solid #D1D9E6; border-radius: 8px; cursor: pointer;
+            transition: 0.2s; user-select: none;
+        }
+        .symbol-option:hover { background: #E1E8F0; }
+        .symbol-option.selected { border-color: var(--primary); background: #EAF2FC; }
+        .symbol-option.correct { border-color: var(--correct); background: #E8F8F5; }
+        .symbol-option.wrong { border-color: var(--wrong); background: #FDEDEC; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">امتحان نهاية الفصل الدراسي الثاني</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('ss3-sec1', event)">السؤال الأول</button>
+                <button class="tab-btn" onclick="openTab('ss3-sec2', event)">السؤال الثاني</button>
+                <button class="tab-btn" onclick="openTab('ss3-sec3', event)">السؤال الثالث</button>
+                <button class="tab-btn" onclick="openTab('ss3-sec4', event)">السؤال الرابع</button>
+                <button class="tab-btn" onclick="openTab('ss3-sec5', event)">السؤال الخامس</button>
+            </div>
+
+            <!-- ==================== SECTION 1: MCQs ==================== -->
+            <div id="ss3-sec1" class="section active">
+                <div class="result-banner" id="res-ss3-1"></div>
+                <h3>السؤال الأول: ضع دائرة حول رمز الإجابة الصحيحة (12 درجة)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">١) أكبر كواكب المجموعة الشمسية حجماً كوكب:</div>
+                    <div class="options-group" data-q="u3q1">
+                        <div class="mcq-option" data-val="a">أ- عطارد</div>
+                        <div class="mcq-option" data-val="b">ب- الزهرة</div>
+                        <div class="mcq-option" data-val="c">ج- الأرض</div>
+                        <div class="mcq-option" data-val="d">د- المشتري</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) العام الميلادي الذي تأسست فيه الجمعية الفلكية العُمانية:</div>
+                    <div class="options-group" data-q="u3q2">
+                        <div class="mcq-option" data-val="a">أ- ٢٠٠٧</div>
+                        <div class="mcq-option" data-val="b">ب- ٢٠٠٨</div>
+                        <div class="mcq-option" data-val="c">ج- ٢٠٠٩</div>
+                        <div class="mcq-option" data-val="d">د- ٢٠١٠</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٣) تشير الصورة التي أمامك إلى أحد مشكلات الغلاف:</div>
+                    <div class="question-image"><img src="../../images/ss3-waterpoll.png" alt="تلوث المياه"></div>
+                    <div class="options-group" data-q="u3q3">
+                        <div class="mcq-option" data-val="a">أ- الصخري</div>
+                        <div class="mcq-option" data-val="b">ب- المائي</div>
+                        <div class="mcq-option" data-val="c">ج- الجوي</div>
+                        <div class="mcq-option" data-val="d">د- الحيوي</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) رمز المحافظة التي تشتهر بإنتاج النفط:</div>
+                    <div class="question-image"><img src="../../images/ss3-oilmap.png" alt="خريطة سلطنة عمان"></div>
+                    <div class="options-group" data-q="u3q4" style="justify-content:center;">
+                        <div class="symbol-option" data-val="a">▲</div>
+                        <div class="symbol-option" data-val="b">●</div>
+                        <div class="symbol-option" data-val="c">▬</div>
+                        <div class="symbol-option" data-val="d">★</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) من الموارد المتجددة التي تحتاج إلى فترة زمنية طويلة لكي تتجدد:</div>
+                    <div class="options-group" data-q="u3q5">
+                        <div class="mcq-option" data-val="a">أ- التربة</div>
+                        <div class="mcq-option" data-val="b">ب- الثروة الحيوانية</div>
+                        <div class="mcq-option" data-val="c">ج- المياه الجوفية</div>
+                        <div class="mcq-option" data-val="d">د- الثروة السمكية</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) أول غزوة خاضها المسلمون وانتصرا فيها:</div>
+                    <div class="options-group" data-q="u3q6">
+                        <div class="mcq-option" data-val="a">أ- غزوة تبوك</div>
+                        <div class="mcq-option" data-val="b">ب- غزوة أحد</div>
+                        <div class="mcq-option" data-val="c">ج- غزوة الخندق</div>
+                        <div class="mcq-option" data-val="d">د- غزوة بدر</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٧) الاتجاه الذي سلكه الرسول ﷺ وأصحابه في هجرتهم من مكة إلى المدينة:</div>
+                    <div class="question-image"><img src="../../images/ss3-hijramap.png" alt="خريطة الهجرة"></div>
+                    <div class="options-group" data-q="u3q7">
+                        <div class="mcq-option" data-val="a">أ- الشمال</div>
+                        <div class="mcq-option" data-val="b">ب- الجنوب</div>
+                        <div class="mcq-option" data-val="c">ج- الشرق</div>
+                        <div class="mcq-option" data-val="d">د- الغرب</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) أول مسجد بُنِي في عُمان:</div>
+                    <div class="options-group" data-q="u3q8">
+                        <div class="mcq-option" data-val="a">أ- الشواذنة</div>
+                        <div class="mcq-option" data-val="b">ب- سعال</div>
+                        <div class="mcq-option" data-val="c">ج- المضمار</div>
+                        <div class="mcq-option" data-val="d">د- النصر</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) تشير الصفات الواردة في النص أمامك إلى أحد الشخصيات العمانية التي عاصرت الرسول ﷺ وهو:</div>
+                    <div style="background:#F8FAFC; padding:15px; border-radius:8px; border:1px solid #E2E8F0; margin:10px 0;">
+                        <p><strong>الأعمال:</strong> كان مستشارًا لملكي عُمان جيفر وعبد، وقد استشاره عندما وصلتهما رسالة الرسول عليه السلام، فصدّق على نبوة سيدنا محمد ﷺ، وأسلم على يد الرسول ﷺ.</p>
+                        <p><strong>الصفات:</strong> كان يتحدث الفارسية، وقارئًا في الكتب السماوية.</p>
+                    </div>
+                    <div class="options-group" data-q="u3q9">
+                        <div class="mcq-option" data-val="a">أ- كعب بن برشه الطاحي</div>
+                        <div class="mcq-option" data-val="b">ب- أبو صفره العتكي</div>
+                        <div class="mcq-option" data-val="c">ج- سلمة بن عياد الأزدي</div>
+                        <div class="mcq-option" data-val="d">د- صالح بن المتوكل</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) من حقوق المواطن التي نص عليها النظام الأساسي للدولة:</div>
+                    <div class="options-group" data-q="u3q10">
+                        <div class="mcq-option" data-val="a">أ- احترام العادات والتقاليد</div>
+                        <div class="mcq-option" data-val="b">ب- الرعاية الصحية</div>
+                        <div class="mcq-option" data-val="c">ج- الالتزام بالأخلاق الحسنة</div>
+                        <div class="mcq-option" data-val="d">د- مشاركة الأسرة في أعمالها</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١١) المقر الرئيسي للجمعية الواضحة أمامك في الصورة:</div>
+                    <div class="question-image"><img src="../../images/ss3-society.png" alt="الجمعية"></div>
+                    <div class="options-group" data-q="u3q11">
+                        <div class="mcq-option" data-val="a">أ- محافظة الظاهرة</div>
+                        <div class="mcq-option" data-val="b">ب- محافظة البريمي</div>
+                        <div class="mcq-option" data-val="c">ج- محافظة مسقط</div>
+                        <div class="mcq-option" data-val="d">د- محافظة الداخلية</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٢) اتفاقية (سيداو) تختص بحقوق:</div>
+                    <div class="options-group" data-q="u3q12">
+                        <div class="mcq-option" data-val="a">أ- الطفل</div>
+                        <div class="mcq-option" data-val="b">ب- المرأة</div>
+                        <div class="mcq-option" data-val="c">ج- ذوي الإعاقة</div>
+                        <div class="mcq-option" data-val="d">د- العمال</div>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss3-1')">تصحيح السؤال الأول ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 2: Question 2 ==================== -->
+            <div id="ss3-sec2" class="section">
+                <div class="result-banner" id="res-ss3-2"></div>
+                <h3>السؤال الثاني (8 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">أولاً: أمامك مجموعة من الصور توضح بعض المشكلات البيئية الناجمة عن الممارسة الخاطئة للإنسان:</div>
+                    <div class="question-image"><img src="../../images/ss3-envtable.png" alt="مشكلات بيئية"></div>
+                    <p>١- المشكلة البيئية الواضحة في الغلاف الصخري هي: <input type="text" class="inline-input" id="u3_2_1" style="width: 60%;" placeholder="..."></p>
+                    <p>٢- المشكلة البيئية الواضحة في الغلاف الحيوي هي: <input type="text" class="inline-input" id="u3_2_2" style="width: 60%;" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثانياً: صنف الموارد الطبيعية الآتية حسب استمراريتها إلى موارد طبيعية متجددة وغير متجددة (النفط - طاقة الرياح - طاقة الشمس - الفحم):</div>
+                    <table>
+                        <tr><th>موارد طبيعية متجددة</th><th>موارد طبيعية غير متجددة</th></tr>
+                        <tr>
+                            <td><input type="text" class="inline-input wide" id="u3_2_ren1" placeholder="..."></td>
+                            <td><input type="text" class="inline-input wide" id="u3_2_non1" placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" class="inline-input wide" id="u3_2_ren2" placeholder="..."></td>
+                            <td><input type="text" class="inline-input wide" id="u3_2_non2" placeholder="..."></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثالثاً: ادرس الشكل الذي أمامك (النباتات والتربة) ثم أجب:</div>
+                    <div class="question-image"><img src="../../images/ss3-plant.png" alt="نباتات وتربة"></div>
+                    <p>١- صف علاقة التفاعل بين الغلاف الحيوي والغلاف الصخري:</p>
+                    <textarea class="inline-input" id="u3_2_3a" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                    
+                    <p style="margin-top:15px;">٢- اقترح حلاً واحداً للوقاية من الأمطار الحمضية:</p>
+                    <input type="text" class="inline-input" id="u3_2_3b" style="width:100%;" placeholder="...">
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss3-2')">تصحيح السؤال الثاني ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 3: Question 3 ==================== -->
+            <div id="ss3-sec3" class="section">
+                <div class="result-banner" id="res-ss3-3"></div>
+                <h3>السؤال الثالث (8 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">أولاً: تأمل الصور الآتية وتوضح الأهمية الاقتصادية للموارد الطبيعية، ثم اكتب أسفل كل صورة الأهمية التي تمثلها:</div>
+                    <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+                        <div style="text-align:center;">
+                            <img src="../../images/ss3-rice.png" style="width:150px; border-radius:8px;">
+                            <br><span>(١)</span><br>
+                            <input type="text" class="inline-input wide" id="u3_3_1" placeholder="...">
+                        </div>
+                        <div style="text-align:center;">
+                            <img src="../../images/ss3-money.png" style="width:150px; border-radius:8px;">
+                            <br><span>(٢)</span><br>
+                            <input type="text" class="inline-input wide" id="u3_3_2" placeholder="...">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثانياً: (أ) يوضح الشكل أدناه مراحل دورة المياه في الطبيعة. اكتب اسم كل مرحلة في مكانها المناسب:</div>
+                    <div class="question-image"><img src="../../images/ss3-watercycle.png" alt="دورة الماء"></div>
+                    <p>المرحلة (١): <input type="text" class="inline-input wide" id="u3_3_w1" placeholder="..."></p>
+                    <p>المرحلة (٢): <input type="text" class="inline-input wide" id="u3_3_w2" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">(ب) علل لما يأتي:</div>
+                    <p>١- انخفاض درجات الحرارة والبرودة الشديدة على كوكب نبتون:</p>
+                    <textarea class="inline-input" id="u3_3_b1" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+
+                    <p style="margin-top:15px;">٢- انضمام سلطنة عمان إلى اتفاقية حقوق الطفل:</p>
+                    <textarea class="inline-input" id="u3_3_b2" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثالثاً: دلل على:</div>
+                    <p>١- كان للمسجد في عهد الرسول ﷺ أدوار مهمة غير كونه مكاناً للعبادة:</p>
+                    <textarea class="inline-input" id="u3_3_c1" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+
+                    <p style="margin-top:15px;">٢- المؤاخاة التي قام بها الرسول ﷺ في المدينة المنورة:</p>
+                    <textarea class="inline-input" id="u3_3_c2" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss3-3')">تصحيح السؤال الثالث ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 4: Question 4 ==================== -->
+            <div id="ss3-sec4" class="section">
+                <div class="result-banner" id="res-ss3-4"></div>
+                <h3>السؤال الرابع (6 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">أولاً: اكتب اسم الشخصية مقابل العبارات:</div>
+                    <table>
+                        <tr><th>الأعمال</th><th>الشخصية</th></tr>
+                        <tr>
+                            <td>١- رافق الصحابي مازن بن غضوبة في رحلته إلى المدينة المنورة، والتقى بالرسول ﷺ وشارك في الفتوحات الإسلامية.</td>
+                            <td><input type="text" class="inline-input wide" id="u3_4_1" placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td>٢- كان في الوفد الذي ذهب إلى المدينة المنورة في عهد أبي بكر الصديق رضي الله عنه، كما شارك في الفتوحات الإسلامية.</td>
+                            <td><input type="text" class="inline-input wide" id="u3_4_2" placeholder="..."></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثانياً: ادرس الخريطة التي أمامك ثم أجب:</div>
+                    <div class="question-image"><img src="../../images/ss3-map2.png" alt="خريطة سلطنة عمان"></div>
+                    <p>أ- ما اسم المدينة التي كانت عاصمة عُمان، والمشار إليها بالرقم (١): <input type="text" class="inline-input wide" id="u3_4_2a" placeholder="..."></p>
+                    
+                    <p style="margin-top:15px;">ب- استنتج سبب شهرة المدينة المشار إليها بالرقم (٢):</p>
+                    <textarea class="inline-input" id="u3_4_2b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثالثاً: "تقوم اللجنة العمانية لحقوق الإنسان بمتابعة أوضاع حقوق الإنسان من خلال عمليتي الرصد وتلقى البلاغات". أجب:</div>
+                    <p>١- استخلص الطرق التي اعتمدت عليها اللجنة في متابعة أوضاع حقوق الإنسان:</p>
+                    <input type="text" class="inline-input" id="u3_4_3a" style="width:100%;" placeholder="...">
+
+                    <p style="margin-top:15px;">٢- دلل على اهتمام سلطنة عمان بالاحتفاء وتكريم المرأة العمانية سنوياً:</p>
+                    <textarea class="inline-input" id="u3_4_3b" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss3-4')">تصحيح السؤال الرابع ✅</button>
+            </div>
+
+            <!-- ==================== SECTION 5: Question 5 ==================== -->
+            <div id="ss3-sec5" class="section">
+                <div class="result-banner" id="res-ss3-5"></div>
+                <h3>السؤال الخامس (6 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">أولاً:</div>
+                    <p>أ- عرف (الكتب السماوية):</p>
+                    <textarea class="inline-input" id="u3_5_1a" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+
+                    <p style="margin-top:15px;">ب- اذكر اثنين من الأدوار المهمة التي قام بها عدد من الشخصيات العمانية التي عاصرت الرسول ﷺ:</p>
+                    <input type="text" class="inline-input" id="u3_5_1b" style="width:100%;" placeholder="...">
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثانياً: ادرس الشكل الذي أمامك ثم أجب:</div>
+                    <div class="question-image"><img src="../../images/ss3-chart.png" alt="مؤسسات التعليم في سلطنة عمان"></div>
+                    
+                    <p>أ- يمثل الشكل المقابل (اختر الإجابة الصحيحة):</p>
+                    <div class="options-group" data-q="u3q5a" style="justify-content:center;">
+                        <div class="mcq-option" data-val="wajibat">واجبات</div>
+                        <div class="mcq-option" data-val="huquq">حقوق</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ب- اذكر المحافظة العمانية التي يزيد فيها عدد المؤسسات التعليمية عن ٢٠٠ مؤسسة:</p>
+                    <input type="text" class="inline-input wide" id="u3_5_2b" placeholder="...">
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">ثالثاً: صنف المؤسسات الوطنية التالية إلى المجال المختصة فيه (المؤسسات الأمنية – المؤسسات الخدمية):</div>
+                    <table>
+                        <tr><th>المؤسسات</th><th>المجال المختصة فيه</th></tr>
+                        <tr>
+                            <td>١- تقديم الخدمات للمواطنين حسب اختصاصها</td>
+                            <td>
+                                <select class="table-select" id="u3_5_3a">
+                                    <option value="">-- اختر --</option>
+                                    <option value="amnia">المؤسسات الأمنية</option>
+                                    <option value="khadamia">المؤسسات الخدمية</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>٢- حفظ الأمن داخل الوطن لينعم المواطن بالرخاء</td>
+                            <td>
+                                <select class="table-select" id="u3_5_3b">
+                                    <option value="">-- اختر --</option>
+                                    <option value="amnia">المؤسسات الأمنية</option>
+                                    <option value="khadamia">المؤسسات الخدمية</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('ss3-5')">تصحيح السؤال الخامس ✅</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-social-unit3.js"></script>
+</body>
+</html>
