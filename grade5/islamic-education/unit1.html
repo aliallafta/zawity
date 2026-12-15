@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان التربية الإسلامية - الصف الخامس</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+    <style>
+        .table-select {
+            width: 100%; padding: 8px; font-family: inherit; font-size: 1rem;
+            border: 1px solid #CBD5E0; border-radius: 5px; text-align: center;
+        }
+        .table-select.correct { border-color: var(--correct); background: #E8F8F5; }
+        .table-select.wrong { border-color: var(--wrong); background: #FDEDEC; }
+        .quran-box {
+            background: #FDF6E3; padding: 20px; border-radius: 10px;
+            border-right: 5px solid #C9A961; font-size: 1.25rem; line-height: 2;
+            text-align: center; margin: 15px 0; font-weight: bold;
+        }
+        .model-answer {
+            display: none; background: #E8F8F5; padding: 15px; border-radius: 8px;
+            border-right: 4px solid var(--correct); margin-top: 10px;
+        }
+        .reveal-btn {
+            background: #F39C12; color: white; border: none; padding: 10px 20px;
+            border-radius: 8px; font-family: inherit; font-weight: bold; cursor: pointer;
+            margin-top: 10px; font-size: 1rem;
+        }
+        .reveal-btn:hover { background: #E67E22; }
+        .self-grade { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+        .self-grade label {
+            background: #F0F4F8; padding: 8px 15px; border-radius: 8px;
+            cursor: pointer; font-weight: bold; border: 2px solid #D1D9E6;
+        }
+        .self-grade input { margin-left: 5px; transform: scale(1.3); }
+        .tf-row { display: flex; gap: 10px; margin-top: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-nav">
+            <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+            <h1 class="page-title">امتحان التربية الإسلامية - الفصل الأول</h1>
+        </div>
+
+        <div class="worksheet-container">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('is-sec1', event)">السؤال الأول</button>
+                <button class="tab-btn" onclick="openTab('is-sec2', event)">السؤال الثاني</button>
+                <button class="tab-btn" onclick="openTab('is-sec3', event)">السؤال الثالث</button>
+                <button class="tab-btn" onclick="openTab('is-sec4', event)">السؤال الرابع</button>
+                <button class="tab-btn" onclick="openTab('is-sec5', event)">السؤال الخامس</button>
+            </div>
+
+            <!-- ==================== Q1: التلاوة والحفظ (Self-Assessment) ==================== -->
+            <div id="is-sec1" class="section active">
+                <div class="result-banner" id="res-is-1"></div>
+                <h3>السؤال الأول (8 درجات) — التلاوة والحفظ</h3>
+
+                <div style="background:#FFF8E7; padding:15px; border-radius:8px; margin-bottom:20px; border-right:4px solid #F39C12;">
+                    ⚠️ <strong>ملاحظة:</strong> هذه الأسئلة تتطلب الكتابة من الحفظ. اكتب إجابتك ثم اضغط "أظهر الإجابة النموذجية" لتقيم نفسك بصدق.
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١) اكتب الآيات الكريمة من قول الله تعالى: ﴿أَلَمْ نَخْلُقكُّم مِّن مَّاءٍ مَّهِينٍ﴾ إلى قول الله تعالى: ﴿أَحْيَاءً وَأَمْوَاتًا﴾. (5 درجات)</div>
+                    <p style="color:#718096; font-size:0.9rem;">سورة المرسلات، الآيات (20–26)</p>
+                    <textarea class="inline-input" id="is1a" style="width:100%; height:150px; text-align:right; line-height:2;" placeholder="اكتب الآيات الكريمة هنا..."></textarea>
+                    
+                    <button class="reveal-btn" onclick="toggleAnswer('model-is1a')">📖 أظهر الإجابة النموذجية</button>
+                    <div class="model-answer" id="model-is1a">
+                        <div class="quran-box">
+                            ﴿أَلَمْ نَخْلُقكُّم مِّن مَّاءٍ مَّهِينٍ ۝ فَجَعَلْنَاهُ فِي قَرَارٍ مَّكِينٍ ۝ إِلَىٰ قَدَرٍ مَّعْلُومٍ ۝ فَقَدَرْنَا فَنِعْمَ الْقَادِرُونَ ۝ وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ ۝ أَلَمْ نَجْعَلِ الْأَرْضَ كِفَاتًا ۝ أَحْيَاءً وَأَمْوَاتًا﴾
+                        </div>
+                        <p style="color:#718096; font-size:0.85rem;">سورة المرسلات: 20-26</p>
+                    </div>
+
+                    <div class="self-grade">
+                        <label><input type="radio" name="sg1a" value="5"> 5/5 (ممتاز)</label>
+                        <label><input type="radio" name="sg1a" value="3"> 3/5 (جيد)</label>
+                        <label><input type="radio" name="sg1a" value="0"> 0/5</label>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٢) اكتب الحديث الشريف الذي بعنوان (فضل العلم) بسنده ومتنه. (3 درجات)</div>
+                    <textarea class="inline-input" id="is1b" style="width:100%; height:150px; text-align:right; line-height:2;" placeholder="اكتب السند والمتن..."></textarea>
+
+                    <button class="reveal-btn" onclick="toggleAnswer('model-is1b')">📖 أظهر الإجابة النموذجية</button>
+                    <div class="model-answer" id="model-is1b">
+                        <div class="quran-box">
+                            أبو عبيدة عن جابر بن زيد عن أبي هريرة قال: قال رسول الله ﷺ:<br>
+                            "من سلك طريقاً يطلب فيه علماً سهّل الله له طريقاً إلى الجنة"
+                        </div>
+                        <p style="color:#718096; font-size:0.85rem;">رواه مسلم</p>
+                    </div>
+
+                    <div class="self-grade">
+                        <label><input type="radio" name="sg1b" value="3"> 3/3 (كامل)</label>
+                        <label><input type="radio" name="sg1b" value="1"> 1/3 (جزئي)</label>
+                        <label><input type="radio" name="sg1b" value="0"> 0/3</label>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('is-1')">احتساب درجة السؤال الأول ✅</button>
+            </div>
+
+            <!-- ==================== Q2 ==================== -->
+            <div id="is-sec2" class="section">
+                <div class="result-banner" id="res-is-2"></div>
+                <h3>السؤال الثاني (12 درجة)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">٣) أكمل العبارة الآتية بما يناسبها:</div>
+                    <p>حكم الميم الساكنة في قول الله تعالى: ﴿إِن كُنتُمْ صَادِقِينَ﴾: <input type="text" class="inline-input wide" id="is2q3" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٤) ضع دائرة حول رقم الإجابة الصحيحة:</div>
+
+                    <p>أ) الصحابي الذي رافق النبي ﷺ في دعوته لأهل الطائف:</p>
+                    <div class="options-group" data-q="is2q4a">
+                        <div class="mcq-option" data-val="a">زيد بن حارثة</div>
+                        <div class="mcq-option" data-val="b">علي بن أبي طالب</div>
+                        <div class="mcq-option" data-val="c">أنس بن مالك</div>
+                        <div class="mcq-option" data-val="d">عبدالله بن عباس</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ب) الصفة التي لا تُعد من آداب طالب العلم هي:</p>
+                    <div class="options-group" data-q="is2q4b">
+                        <div class="mcq-option" data-val="a">الإخلاص</div>
+                        <div class="mcq-option" data-val="b">الصبر</div>
+                        <div class="mcq-option" data-val="c">الإتقان</div>
+                        <div class="mcq-option" data-val="d">التكبر</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ج) نستنتج من قول الله تعالى: ﴿إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ﴾ اسماً من أسماء الله تعالى هو:</p>
+                    <div class="options-group" data-q="is2q4c">
+                        <div class="mcq-option" data-val="a">الهادي</div>
+                        <div class="mcq-option" data-val="b">الخبير</div>
+                        <div class="mcq-option" data-val="c">السميع</div>
+                        <div class="mcq-option" data-val="d">البصير</div>
+                    </div>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٥) أكمل العبارات الآتية بما يناسبها:</div>
+                    <p>أ) تسمى الدابة التي ركبها الرسول ﷺ في حادثة الإسراء والمعراج بـ: <input type="text" class="inline-input wide" id="is2q5a" placeholder="..."></p>
+                    <p style="margin-top:10px;">ب) قال الله تعالى: ﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ﴾ تشير الآية الكريمة إلى مظهر من مظاهر الأخوة في الإسلام هو: <input type="text" class="inline-input wide" id="is2q5b" placeholder="..."></p>
+                    <p style="margin-top:10px;">ج) إرجاعي للكتاب الذي استعرته من مركز مصادر التعلم دون العبث به دليل على التزامي بخلق: <input type="text" class="inline-input wide" id="is2q5c" placeholder="..."></p>
+                    <p style="margin-top:10px;">د) الجمع بين صلاتي المغرب والعشاء في البيت رغبةً في الذهاب إلى السوق حكمه: <input type="text" class="inline-input wide" id="is2q5d" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٦) ضع علامة (✓) أمام العبارة الصحيحة، وصوّب ما تحته خط إذا كانت العبارة خطأ:</div>
+
+                    <p>أ) وردت آية الكرسي في سورة البقرة.</p>
+                    <div class="options-group" data-q="is2q6a">
+                        <div class="mcq-option" data-val="true">✓ صح</div>
+                        <div class="mcq-option" data-val="false">✗ خطأ</div>
+                    </div>
+
+                    <p style="margin-top:15px;">ب) يشير قوله ﷺ: "يا بلال أقم الصلاة أرحنا بها" إلى فائدة من فوائد الصلاة هي <u>محو الخطايا</u>.</p>
+                    <div class="options-group" data-q="is2q6b">
+                        <div class="mcq-option" data-val="true">✓ صح</div>
+                        <div class="mcq-option" data-val="false">✗ خطأ</div>
+                    </div>
+                    <p style="margin-top:8px;">التصويب (إن كانت خطأ): <input type="text" class="inline-input wide" id="is2q6b_correct" placeholder="..."></p>
+
+                    <p style="margin-top:15px;">ج) إذا صلى المسافر صلاة العصر خلف إمام مقيم فإنه <u>يصليها ركعتين</u>.</p>
+                    <div class="options-group" data-q="is2q6c">
+                        <div class="mcq-option" data-val="true">✓ صح</div>
+                        <div class="mcq-option" data-val="false">✗ خطأ</div>
+                    </div>
+                    <p style="margin-top:8px;">التصويب (إن كانت خطأ): <input type="text" class="inline-input wide" id="is2q6c_correct" placeholder="..."></p>
+
+                    <p style="margin-top:15px;">د) الذهاب إلى الطبيب عند المرض لأخذ العلاج من علامات الإيمان بالله (التوكل على الله).</p>
+                    <div class="options-group" data-q="is2q6d">
+                        <div class="mcq-option" data-val="true">✓ صح</div>
+                        <div class="mcq-option" data-val="false">✗ خطأ</div>
+                    </div>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('is-2')">تصحيح السؤال الثاني ✅</button>
+            </div>
+
+            <!-- ==================== Q3 ==================== -->
+            <div id="is-sec3" class="section">
+                <div class="result-banner" id="res-is-3"></div>
+                <h3>السؤال الثالث (6 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">٧) عَرّف التجويد لغةً:</div>
+                    <input type="text" class="inline-input" id="is3q7" style="width:100%;" placeholder="...">
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٨) اذكر اثنين من أفعال الصلاة:</div>
+                    <p>١- <input type="text" class="inline-input wide" id="is3q8a" placeholder="..."></p>
+                    <p style="margin-top:10px;">٢- <input type="text" class="inline-input wide" id="is3q8b" placeholder="..."></p>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">٩) ما دلالة كتمان السيدة أسماء بنت أبي بكر رضي الله عنها لخبر هجرة الرسول ﷺ على الرغم من إيذاء أبي جهل لها؟</div>
+                    <textarea class="inline-input" id="is3q9" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٠) اشرح قول الله تعالى: ﴿إِلَىٰ قَدَرٍ مَّعْلُومٍ﴾:</div>
+                    <textarea class="inline-input" id="is3q10" style="width:100%; height:70px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('is-3')">تصحيح السؤال الثالث ✅</button>
+            </div>
+
+            <!-- ==================== Q4 ==================== -->
+            <div id="is-sec4" class="section">
+                <div class="result-banner" id="res-is-4"></div>
+                <h3>السؤال الرابع (7 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">١١) قال الله تعالى: ﴿وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا﴾. كيف تطبق مفهوم الآية الكريمة عند تلاوتك لكتاب الله تعالى؟</div>
+                    <textarea class="inline-input" id="is4q11" style="width:100%; height:70px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٢) كان رسول الله ﷺ كثير التبسم في وجه الآخرين. في ضوء العبارة السابقة أجب:</div>
+                    <p>أ) كيف تقتدي بالنبي ﷺ عند لقائك بوالدتك بعد عودتك من المدرسة؟</p>
+                    <textarea class="inline-input" id="is4q12a" style="width:100%; height:60px; text-align:right;" placeholder="..."></textarea>
+
+                    <p style="margin-top:12px;">ب) قدّم توجيهاً لزميلك الذي يعبس في وجه الآخرين مبيناً له أثر الابتسامة:</p>
+                    <textarea class="inline-input" id="is4q12b" style="width:100%; height:70px; text-align:right;" placeholder="..."></textarea>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٣) كيف تتصرف في المواقف الآتية:</div>
+                    <p>أ) أردت الإجابة عن السؤال الذي طرحه معلمك؟</p>
+                    <input type="text" class="inline-input" id="is4q13a" style="width:100%;" placeholder="...">
+
+                    <p style="margin-top:12px;">ب) أساء إليك أحد الأشخاص بكلام ساخر؟</p>
+                    <input type="text" class="inline-input" id="is4q13b" style="width:100%;" placeholder="...">
+
+                    <p style="margin-top:12px;">ج) دخلت المسجد لأداء صلاة الظهر وقد تجاوزت مسافة السفر؟</p>
+                    <input type="text" class="inline-input" id="is4q13c" style="width:100%;" placeholder="...">
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('is-4')">تصحيح السؤال الرابع ✅</button>
+            </div>
+
+            <!-- ==================== Q5 ==================== -->
+            <div id="is-sec5" class="section">
+                <div class="result-banner" id="res-is-5"></div>
+                <h3>السؤال الخامس (7 درجات)</h3>
+
+                <div class="question-block">
+                    <div class="q-title">١٤) صنّف الأمثلة الآتية بما يناسبها من العلوم في الجدول:</div>
+                    <p style="color:#718096;">(تعلم أحكام الصلاة - ابتكار الأدوية اللازمة للعلاج - رسم الطرق والجسور - الصيد)</p>
+                    <table>
+                        <tr>
+                            <th>العلوم الشرعية</th>
+                            <th>علوم الطب</th>
+                            <th>الهندسة المعمارية</th>
+                            <th>العلوم المهنية</th>
+                        </tr>
+                        <tr>
+                            <td>
+                                <select class="table-select" id="is5q14a">
+                                    <option value="">-- اختر --</option>
+                                    <option value="sharia">تعلم أحكام الصلاة</option>
+                                    <option value="tib">ابتكار الأدوية</option>
+                                    <option value="handasa">رسم الطرق والجسور</option>
+                                    <option value="mihania">الصيد</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="table-select" id="is5q14b">
+                                    <option value="">-- اختر --</option>
+                                    <option value="sharia">تعلم أحكام الصلاة</option>
+                                    <option value="tib">ابتكار الأدوية</option>
+                                    <option value="handasa">رسم الطرق والجسور</option>
+                                    <option value="mihania">الصيد</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="table-select" id="is5q14c">
+                                    <option value="">-- اختر --</option>
+                                    <option value="sharia">تعلم أحكام الصلاة</option>
+                                    <option value="tib">ابتكار الأدوية</option>
+                                    <option value="handasa">رسم الطرق والجسور</option>
+                                    <option value="mihania">الصيد</option>
+                                </select>
+                            </td>
+                            <td>
+                                <select class="table-select" id="is5q14d">
+                                    <option value="">-- اختر --</option>
+                                    <option value="sharia">تعلم أحكام الصلاة</option>
+                                    <option value="tib">ابتكار الأدوية</option>
+                                    <option value="handasa">رسم الطرق والجسور</option>
+                                    <option value="mihania">الصيد</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٥) تأمل الصورة الآتية ثم أجب:</div>
+                    <div class="question-image"><img src="../../images/islamic-q15-sujud.png" alt="مصلي في سجود"></div>
+
+                    <p>أ) استنتج خطأً واحداً وقع فيه المصلي أثناء سجوده:</p>
+                    <input type="text" class="inline-input" id="is5q15a" style="width:100%;" placeholder="...">
+
+                    <p style="margin-top:12px;">ب) صحح الخطأ الذي وقع فيه:</p>
+                    <input type="text" class="inline-input" id="is5q15b" style="width:100%;" placeholder="...">
+                </div>
+
+                <div class="question-block">
+                    <div class="q-title">١٦) زميلك في الصف الخامس وهبه الله تعالى صوتاً جميلاً عند تلاوة القرآن الكريم لكنه يمنع عن المشاركة في الإذاعة المدرسية مع رغبته في ذلك خوفاً من آراء زملائه. في ضوء الموقف السابق أجب:</div>
+
+                    <p>أ) ما الصفة التي يفتقدها زميلك؟</p>
+                    <input type="text" class="inline-input wide" id="is5q16a" placeholder="...">
+
+                    <p style="margin-top:12px;">ب) اقترح عليه عاملين يعيناه على تنمية تلك الصفة:</p>
+                    <p>١- <input type="text" class="inline-input" id="is5q16b1" style="width:70%;" placeholder="..."></p>
+                    <p style="margin-top:8px;">٢- <input type="text" class="inline-input" id="is5q16b2" style="width:70%;" placeholder="..."></p>
+                </div>
+
+                <button class="action-btn check" onclick="checkSection('is-5')">تصحيح السؤال الخامس ✅</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="../../js/utils.js"></script>
+    <script src="../../js/test-islamic-unit1.js"></script>
+</body>
+</html>
