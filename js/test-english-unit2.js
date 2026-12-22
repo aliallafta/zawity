@@ -80,37 +80,6 @@ window.addEventListener('load', () => {
     if (w2) w2.addEventListener('input', () => updateWordCount('eng2-w2', 'wc-e2w2'));
 });
 
-// ---------- Audio segments (single MP3, both parts) ----------
-const AUDIO_SEGMENTS = {
-    'audio-eng2-1': { start: 0,   end: null },
-    'audio-eng2-2': { start: 0, end: null }
-};
-
-function setupAudioSegment(audioId, segment) {
-    const audio = document.getElementById(audioId);
-    if (!audio) return;
-
-    audio.addEventListener('loadedmetadata', () => {
-        audio.currentTime = segment.start;
-    });
-
-    audio.addEventListener('play', () => {
-        const t = audio.currentTime;
-        if (t < segment.start || (segment.end !== null && t >= segment.end)) {
-            audio.currentTime = segment.start;
-        }
-    });
-
-    if (segment.end !== null) {
-        audio.addEventListener('timeupdate', () => {
-            if (audio.currentTime >= segment.end) audio.pause();
-        });
-    }
-}
-
-window.addEventListener('load', () => {
-    Object.entries(AUDIO_SEGMENTS).forEach(([id, seg]) => setupAudioSegment(id, seg));
-});
 
 // ---------- Sections ----------
 function checkSection(section) {
