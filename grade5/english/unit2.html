@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Exam (Afternoon) - Grade 5</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+
+    <style>
+        .inline-input, textarea.inline-input { direction: ltr; text-align: left; }
+        .feedback-text { margin-left: 8px; margin-right: 0; }
+        .q-title { text-align: left; }
+        .instruction {
+            background: #F4F7FB; border-left: 4px solid var(--primary);
+            padding: 12px 15px; border-radius: 8px; margin-bottom: 15px;
+        }
+        .audio-box {
+            background: #EEF6FF; border: 2px dashed #4A90E2; border-radius: 12px;
+            padding: 15px; text-align: center; margin: 15px 0;
+        }
+        .audio-label { font-weight: 900; color: var(--primary); margin: 0 0 10px 0; }
+        .audio-box audio { width: 100%; max-width: 420px; }
+
+        .picture-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 12px; margin: 15px 0;
+        }
+        .picture-card {
+            border: 2px solid #D1D9E6; border-radius: 10px; padding: 8px;
+            text-align: center; background: #fff;
+        }
+        .picture-card .letter {
+            font-weight: 900; color: var(--primary); font-size: 1.1rem;
+            display: block; margin-bottom: 4px;
+        }
+        .picture-card img { width: 100%; height: 90px; object-fit: contain; }
+
+        .match-row {
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+            margin: 8px 0;
+        }
+        .match-row .num { font-weight: 900; width: 34px; }
+
+        .bubble {
+            width: 44px; height: 44px; padding: 0; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 900; font-size: 1rem;
+        }
+        .bubble.word { width: auto; border-radius: 22px; padding: 0 16px; }
+
+        .word-count { font-size: 0.9rem; color: #718096; margin-top: 6px; }
+        .word-count.ok { color: var(--correct); font-weight: bold; }
+        .rubric { font-size: 0.9rem; color: #4A5568; background:#F8FAFC;
+                  padding: 10px 14px; border-radius: 8px; margin-top: 10px; }
+        .self-grade { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+        .self-grade label {
+            background: #F0F4F8; border: 2px solid #D1D9E6; border-radius: 8px;
+            padding: 6px 14px; cursor: pointer; font-weight: bold;
+        }
+        .self-grade input { margin-right: 5px; transform: scale(1.2); }
+        .note-self {
+            background: #FFF8E7; padding: 12px 15px; border-radius: 8px;
+            border-left: 4px solid #F39C12; margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="top-nav">
+        <a href="index.html" class="back-btn">⬅️ Back to tests</a>
+        <h1 class="page-title">English Exam — Grade 5, Afternoon Session</h1>
+    </div>
+
+    <div class="worksheet-container">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab('eng2-sec1', event)">Listening 1</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec2', event)">Listening 2</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec3', event)">Vocabulary</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec4', event)">Grammar</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec5', event)">Reading 1</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec6', event)">Reading 2</button>
+            <button class="tab-btn" onclick="openTab('eng2-sec7', event)">Writing</button>
+        </div>
+
+        <!-- ================= LISTENING 1 ================= -->
+        <div id="eng2-sec1" class="section active">
+            <div class="result-banner" id="res-eng2-1"></div>
+            <h3>LISTENING 1 (Items 1–5) — 5 marks</h3>
+
+            <div class="audio-box">
+                <p class="audio-label">🎧 Audio — Listening 1</p>
+                <audio id="audio-eng2-1" controls preload="metadata">
+                    <source src="../../audio/eng-unit2-listening.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <div class="instruction">
+                You will hear five short dialogues about <strong>shopping</strong>.
+                Match each text with the correct picture.
+            </div>
+
+            <div class="picture-grid">
+                <div class="picture-card"><span class="letter">A</span><img src="../../images/eng2-l1-a.png" alt="A"></div>
+                <div class="picture-card"><span class="letter">B</span><img src="../../images/eng2-l1-b.png" alt="B"></div>
+                <div class="picture-card"><span class="letter">C</span><img src="../../images/eng2-l1-c.png" alt="C"></div>
+                <div class="picture-card"><span class="letter">D</span><img src="../../images/eng2-l1-d.png" alt="D"></div>
+                <div class="picture-card"><span class="letter">E</span><img src="../../images/eng2-l1-e.png" alt="E"></div>
+                <div class="picture-card"><span class="letter">F</span><img src="../../images/eng2-l1-f.png" alt="F"></div>
+            </div>
+
+            <div class="question-block">
+                <div class="match-row"><span class="num">1.</span>
+                    <div class="options-group" data-q="e2u1q1">
+                        <div class="mcq-option bubble" data-val="A">A</div>
+                        <div class="mcq-option bubble" data-val="B">B</div>
+                        <div class="mcq-option bubble" data-val="C">C</div>
+                        <div class="mcq-option bubble" data-val="D">D</div>
+                        <div class="mcq-option bubble" data-val="E">E</div>
+                        <div class="mcq-option bubble" data-val="F">F</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">2.</span>
+                    <div class="options-group" data-q="e2u1q2">
+                        <div class="mcq-option bubble" data-val="A">A</div>
+                        <div class="mcq-option bubble" data-val="B">B</div>
+                        <div class="mcq-option bubble" data-val="C">C</div>
+                        <div class="mcq-option bubble" data-val="D">D</div>
+                        <div class="mcq-option bubble" data-val="E">E</div>
+                        <div class="mcq-option bubble" data-val="F">F</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">3.</span>
+                    <div class="options-group" data-q="e2u1q3">
+                        <div class="mcq-option bubble" data-val="A">A</div>
+                        <div class="mcq-option bubble" data-val="B">B</div>
+                        <div class="mcq-option bubble" data-val="C">C</div>
+                        <div class="mcq-option bubble" data-val="D">D</div>
+                        <div class="mcq-option bubble" data-val="E">E</div>
+                        <div class="mcq-option bubble" data-val="F">F</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">4.</span>
+                    <div class="options-group" data-q="e2u1q4">
+                        <div class="mcq-option bubble" data-val="A">A</div>
+                        <div class="mcq-option bubble" data-val="B">B</div>
+                        <div class="mcq-option bubble" data-val="C">C</div>
+                        <div class="mcq-option bubble" data-val="D">D</div>
+                        <div class="mcq-option bubble" data-val="E">E</div>
+                        <div class="mcq-option bubble" data-val="F">F</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">5.</span>
+                    <div class="options-group" data-q="e2u1q5">
+                        <div class="mcq-option bubble" data-val="A">A</div>
+                        <div class="mcq-option bubble" data-val="B">B</div>
+                        <div class="mcq-option bubble" data-val="C">C</div>
+                        <div class="mcq-option bubble" data-val="D">D</div>
+                        <div class="mcq-option bubble" data-val="E">E</div>
+                        <div class="mcq-option bubble" data-val="F">F</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="note-self">
+                ⚠️ The marking guide for this session does not include Listening answers.
+                After you answer, listen again and count how many you got right, then enter your score below.
+            </div>
+
+            <p><strong>My score for Listening 1 (out of 5):</strong></p>
+            <div class="self-grade" id="sg-e2l1">
+                <label><input type="radio" name="sge2l1" value="5">5</label>
+                <label><input type="radio" name="sge2l1" value="4">4</label>
+                <label><input type="radio" name="sge2l1" value="3">3</label>
+                <label><input type="radio" name="sge2l1" value="2">2</label>
+                <label><input type="radio" name="sge2l1" value="1">1</label>
+                <label><input type="radio" name="sge2l1" value="0">0</label>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-1')">Save Listening 1 Score ✅</button>
+        </div>
+
+        <!-- ================= LISTENING 2 ================= -->
+        <div id="eng2-sec2" class="section">
+            <div class="result-banner" id="res-eng2-2"></div>
+            <h3>LISTENING 2 (Items 6–10) — 5 marks</h3>
+
+            <div class="audio-box">
+                <p class="audio-label">🎧 Audio — Listening 2</p>
+                <audio id="audio-eng2-2" controls preload="metadata">
+                    <source src="../../audio/eng-unit2-listening2.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+
+            <div class="instruction">
+                You will hear a dialogue between Ali and Fatima about visiting the Space Museum.
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">6. Fatima went on the school trip to the Space Museum ______.</div>
+                <div class="options-group" data-q="e2u2q6">
+                    <div class="mcq-option" data-val="a">Last week</div>
+                    <div class="mcq-option" data-val="b">yesterday</div>
+                    <div class="mcq-option" data-val="c">Last month</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">7. At the museum, she saw a spacesuit and ______.</div>
+                <div class="options-group" data-q="e2u2q7">
+                    <div class="mcq-option" data-val="a">planets</div>
+                    <div class="mcq-option" data-val="b">stars</div>
+                    <div class="mcq-option" data-val="c">a rocket</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">8. Astronauts sleep in ______.</div>
+                <div class="options-group" data-q="e2u2q8">
+                    <div class="mcq-option" data-val="a">small beds</div>
+                    <div class="mcq-option" data-val="b">floating rooms</div>
+                    <div class="mcq-option" data-val="c">sleeping bags</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">9. The museum opens from 9 am to ______.</div>
+                <div class="options-group" data-q="e2u2q9">
+                    <div class="mcq-option" data-val="a">3 pm</div>
+                    <div class="mcq-option" data-val="b">5 pm</div>
+                    <div class="mcq-option" data-val="c">8 pm</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">10. The ticket price for students is ______.</div>
+                <div class="options-group" data-q="e2u2q10">
+                    <div class="mcq-option" data-val="a">one rial</div>
+                    <div class="mcq-option" data-val="b">two rials</div>
+                    <div class="mcq-option" data-val="c">free</div>
+                </div>
+            </div>
+
+            <div class="note-self">
+                ⚠️ No answers for this listening section in the marking guide. Self-assess below.
+            </div>
+
+            <p><strong>My score for Listening 2 (out of 5):</strong></p>
+            <div class="self-grade" id="sg-e2l2">
+                <label><input type="radio" name="sge2l2" value="5">5</label>
+                <label><input type="radio" name="sge2l2" value="4">4</label>
+                <label><input type="radio" name="sge2l2" value="3">3</label>
+                <label><input type="radio" name="sge2l2" value="2">2</label>
+                <label><input type="radio" name="sge2l2" value="1">1</label>
+                <label><input type="radio" name="sge2l2" value="0">0</label>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-2')">Save Listening 2 Score ✅</button>
+        </div>
+
+        <!-- ================= VOCABULARY ================= -->
+        <div id="eng2-sec3" class="section">
+            <div class="result-banner" id="res-eng2-3"></div>
+            <h3>VOCABULARY (Items 1–5) — 5 marks</h3>
+
+            <div class="instruction">
+                Match the pictures with the words. For each picture, click the bubble under the correct word.
+            </div>
+
+            <div class="picture-grid">
+                <div class="picture-card"><span class="letter">1</span><img src="../../images/eng2-vocab-1.png" alt="1"></div>
+                <div class="picture-card"><span class="letter">2</span><img src="../../images/eng2-vocab-2.png" alt="2"></div>
+                <div class="picture-card"><span class="letter">3</span><img src="../../images/eng2-vocab-3.png" alt="3"></div>
+                <div class="picture-card"><span class="letter">4</span><img src="../../images/eng2-vocab-4.png" alt="4"></div>
+                <div class="picture-card"><span class="letter">5</span><img src="../../images/eng2-vocab-5.png" alt="5"></div>
+            </div>
+
+            <div class="question-block">
+                <div class="match-row"><span class="num">1.</span>
+                    <div class="options-group" data-q="e2u3q1">
+                        <div class="mcq-option bubble word" data-val="astronaut">astronaut</div>
+                        <div class="mcq-option bubble word" data-val="robot">robot</div>
+                        <div class="mcq-option bubble word" data-val="keyboard">keyboard</div>
+                        <div class="mcq-option bubble word" data-val="rocket">rocket</div>
+                        <div class="mcq-option bubble word" data-val="planet">planet</div>
+                        <div class="mcq-option bubble word" data-val="wallet">wallet</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">2.</span>
+                    <div class="options-group" data-q="e2u3q2">
+                        <div class="mcq-option bubble word" data-val="astronaut">astronaut</div>
+                        <div class="mcq-option bubble word" data-val="robot">robot</div>
+                        <div class="mcq-option bubble word" data-val="keyboard">keyboard</div>
+                        <div class="mcq-option bubble word" data-val="rocket">rocket</div>
+                        <div class="mcq-option bubble word" data-val="planet">planet</div>
+                        <div class="mcq-option bubble word" data-val="wallet">wallet</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">3.</span>
+                    <div class="options-group" data-q="e2u3q3">
+                        <div class="mcq-option bubble word" data-val="astronaut">astronaut</div>
+                        <div class="mcq-option bubble word" data-val="robot">robot</div>
+                        <div class="mcq-option bubble word" data-val="keyboard">keyboard</div>
+                        <div class="mcq-option bubble word" data-val="rocket">rocket</div>
+                        <div class="mcq-option bubble word" data-val="planet">planet</div>
+                        <div class="mcq-option bubble word" data-val="wallet">wallet</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">4.</span>
+                    <div class="options-group" data-q="e2u3q4">
+                        <div class="mcq-option bubble word" data-val="astronaut">astronaut</div>
+                        <div class="mcq-option bubble word" data-val="robot">robot</div>
+                        <div class="mcq-option bubble word" data-val="keyboard">keyboard</div>
+                        <div class="mcq-option bubble word" data-val="rocket">rocket</div>
+                        <div class="mcq-option bubble word" data-val="planet">planet</div>
+                        <div class="mcq-option bubble word" data-val="wallet">wallet</div>
+                    </div>
+                </div>
+                <div class="match-row"><span class="num">5.</span>
+                    <div class="options-group" data-q="e2u3q5">
+                        <div class="mcq-option bubble word" data-val="astronaut">astronaut</div>
+                        <div class="mcq-option bubble word" data-val="robot">robot</div>
+                        <div class="mcq-option bubble word" data-val="keyboard">keyboard</div>
+                        <div class="mcq-option bubble word" data-val="rocket">rocket</div>
+                        <div class="mcq-option bubble word" data-val="planet">planet</div>
+                        <div class="mcq-option bubble word" data-val="wallet">wallet</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-3')">Check Vocabulary ✅</button>
+        </div>
+
+        <!-- ================= GRAMMAR ================= -->
+        <div id="eng2-sec4" class="section">
+            <div class="result-banner" id="res-eng2-4"></div>
+            <h3>GRAMMAR (Items 6–10) — 5 marks</h3>
+            <div class="instruction">Choose the correct option.</div>
+
+            <div class="question-block">
+                <div class="q-title">6. Raya is shorter ______ her sister.</div>
+                <div class="options-group" data-q="e2u4q6">
+                    <div class="mcq-option" data-val="the">the</div>
+                    <div class="mcq-option" data-val="than">than</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">7. Ahmed ______ the story last week.</div>
+                <div class="options-group" data-q="e2u4q7">
+                    <div class="mcq-option" data-val="wrote">wrote</div>
+                    <div class="mcq-option" data-val="writes">writes</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">8. I watched a film ______ was about the lion king.</div>
+                <div class="options-group" data-q="e2u4q8">
+                    <div class="mcq-option" data-val="who">who</div>
+                    <div class="mcq-option" data-val="which">which</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">9. Salim is ______ juggling balls.</div>
+                <div class="options-group" data-q="e2u4q9">
+                    <div class="mcq-option" data-val="goodat">good at</div>
+                    <div class="mcq-option" data-val="goodto">good to</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">10. ______ Maryam visit you yesterday?</div>
+                <div class="options-group" data-q="e2u4q10">
+                    <div class="mcq-option" data-val="did">Did</div>
+                    <div class="mcq-option" data-val="does">Does</div>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-4')">Check Grammar ✅</button>
+        </div>
+
+        <!-- ================= READING 1 ================= -->
+        <div id="eng2-sec5" class="section">
+            <div class="result-banner" id="res-eng2-5"></div>
+            <h3>READING 1 (Items 1–5) — 5 marks</h3>
+            <div class="instruction">Match the texts with the pictures.</div>
+
+            <div class="picture-grid">
+                <div class="picture-card"><span class="letter">A</span><img src="../../images/eng2-r1-a.png" alt="A"></div>
+                <div class="picture-card"><span class="letter">B</span><img src="../../images/eng2-r1-b.png" alt="B"></div>
+                <div class="picture-card"><span class="letter">C</span><img src="../../images/eng2-r1-c.png" alt="C"></div>
+                <div class="picture-card"><span class="letter">D</span><img src="../../images/eng2-r1-d.png" alt="D"></div>
+                <div class="picture-card"><span class="letter">E</span><img src="../../images/eng2-r1-e.png" alt="E"></div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">1. Fatma is confident. She's great at juggling and always practices it before the talent show starts.</div>
+                <div class="options-group" data-q="e2u5q1">
+                    <div class="mcq-option bubble" data-val="A">A</div>
+                    <div class="mcq-option bubble" data-val="B">B</div>
+                    <div class="mcq-option bubble" data-val="C">C</div>
+                    <div class="mcq-option bubble" data-val="D">D</div>
+                    <div class="mcq-option bubble" data-val="E">E</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">2. Ali is baking a cake with chocolate and strawberries. He is decorating it with cream and fruit.</div>
+                <div class="options-group" data-q="e2u5q2">
+                    <div class="mcq-option bubble" data-val="A">A</div>
+                    <div class="mcq-option bubble" data-val="B">B</div>
+                    <div class="mcq-option bubble" data-val="C">C</div>
+                    <div class="mcq-option bubble" data-val="D">D</div>
+                    <div class="mcq-option bubble" data-val="E">E</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">3. Muna went to the butchers'. She bought one chicken and one kilo of fresh meat.</div>
+                <div class="options-group" data-q="e2u5q3">
+                    <div class="mcq-option bubble" data-val="A">A</div>
+                    <div class="mcq-option bubble" data-val="B">B</div>
+                    <div class="mcq-option bubble" data-val="C">C</div>
+                    <div class="mcq-option bubble" data-val="D">D</div>
+                    <div class="mcq-option bubble" data-val="E">E</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">4. We are visiting a space museum. There is a big spacesuit behind the glass display.</div>
+                <div class="options-group" data-q="e2u5q4">
+                    <div class="mcq-option bubble" data-val="A">A</div>
+                    <div class="mcq-option bubble" data-val="B">B</div>
+                    <div class="mcq-option bubble" data-val="C">C</div>
+                    <div class="mcq-option bubble" data-val="D">D</div>
+                    <div class="mcq-option bubble" data-val="E">E</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">5. I bought a football and a red cap from the gift shop near the corner.</div>
+                <div class="options-group" data-q="e2u5q5">
+                    <div class="mcq-option bubble" data-val="A">A</div>
+                    <div class="mcq-option bubble" data-val="B">B</div>
+                    <div class="mcq-option bubble" data-val="C">C</div>
+                    <div class="mcq-option bubble" data-val="D">D</div>
+                    <div class="mcq-option bubble" data-val="E">E</div>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-5')">Check Reading 1 ✅</button>
+        </div>
+
+        <!-- ================= READING 2 ================= -->
+        <div id="eng2-sec6" class="section">
+            <div class="result-banner" id="res-eng2-6"></div>
+            <h3>READING 2 (Items 6–10) — 5 marks</h3>
+
+            <div class="instruction">
+                <strong>Read the text. Are the statements True or False?</strong>
+            </div>
+
+            <div style="background:#F8FAFC;padding:18px;border-radius:10px;border:1px solid #E2E8F0;line-height:1.9;">
+                Last Sunday, Ali went to the mall with his brother because their father was at work.
+                They wanted to buy a new bag for school. After visiting two shops, Ali didn't find his
+                phone. He searched in his pockets, but it wasn't there. He was very worried. Ali and
+                his brother went back to the second shop and asked the shopkeeper. The man smiled and
+                said, "Yes! A customer found it and gave it to me." Ali was so happy and thanked the
+                man many times. He learned to be more careful with his things. After that, Ali kept
+                his phone in his bag. It was a day he won't forget.
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">6. Ali went to the mall with his father.</div>
+                <div class="options-group" data-q="e2u6q6">
+                    <div class="mcq-option" data-val="true">True</div>
+                    <div class="mcq-option" data-val="false">False</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">7. Ali lost his phone after visiting two shops.</div>
+                <div class="options-group" data-q="e2u6q7">
+                    <div class="mcq-option" data-val="true">True</div>
+                    <div class="mcq-option" data-val="false">False</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">8. A customer gave the phone to the shopkeeper.</div>
+                <div class="options-group" data-q="e2u6q8">
+                    <div class="mcq-option" data-val="true">True</div>
+                    <div class="mcq-option" data-val="false">False</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">9. Ali left the mall without finding his phone.</div>
+                <div class="options-group" data-q="e2u6q9">
+                    <div class="mcq-option" data-val="true">True</div>
+                    <div class="mcq-option" data-val="false">False</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">10. Ali decided to keep his phone in his bag next time.</div>
+                <div class="options-group" data-q="e2u6q10">
+                    <div class="mcq-option" data-val="true">True</div>
+                    <div class="mcq-option" data-val="false">False</div>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-6')">Check Reading 2 ✅</button>
+        </div>
+
+        <!-- ================= WRITING ================= -->
+        <div id="eng2-sec7" class="section">
+            <div class="result-banner" id="res-eng2-7"></div>
+            <h3>WRITING — 10 marks</h3>
+            <div class="note-self">
+                ✍️ Writing is <strong>self-assessed</strong>. Write your answer, check the word count,
+                then pick a mark from the official rubric.
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">WRITING 1 (5 marks)</div>
+                <div class="instruction">
+                    Write a descriptive text of <strong>at least 40 words</strong> on:<br>
+                    <strong>"My Favourite School Subject"</strong><br>
+                    Plan with: What subject do you enjoy? Why is it your favourite?
+                </div>
+
+                <textarea class="inline-input" id="eng2-w1" style="width:100%;height:170px;line-height:1.8;"
+                          placeholder="Write about your favourite school subject here..."></textarea>
+                <div class="word-count" id="wc-e2w1">Word count: 0 (minimum 40)</div>
+
+                <div class="rubric">
+                    <strong>Official rubric:</strong><br>
+                    5 = all information, clear, well-organised<br>
+                    4 = most information, some errors<br>
+                    3 = some information missing, frequent errors<br>
+                    2 = inadequate, poorly structured<br>
+                    1 = very feeble attempt<br>
+                    0 = no attempt / irrelevant / copied
+                </div>
+
+                <div class="self-grade">
+                    <label><input type="radio" name="sge2w1" value="5">5</label>
+                    <label><input type="radio" name="sge2w1" value="4">4</label>
+                    <label><input type="radio" name="sge2w1" value="3">3</label>
+                    <label><input type="radio" name="sge2w1" value="2">2</label>
+                    <label><input type="radio" name="sge2w1" value="1">1</label>
+                    <label><input type="radio" name="sge2w1" value="0">0</label>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">WRITING 2 (5 marks)</div>
+                <div class="instruction">
+                    <strong>Situation:</strong> You are planning to celebrate your birthday party next week.
+                    You want to invite your friend Sami / Samia. Write an email to invite him / her.
+                    <strong>At least 40 words.</strong><br>
+                    Plan with: When is the party? Where is it? What time does it start? What will you do there?
+                </div>
+
+                <p style="margin-bottom:5px;"><strong>To:</strong> Sami / Samia</p>
+                <p style="margin-bottom:5px;"><strong>Subject:</strong> My Birthday Party</p>
+                <textarea class="inline-input" id="eng2-w2" style="width:100%;height:170px;line-height:1.8;"
+                          placeholder="Dear Sami / Samia,&#10;I am having a birthday party..."></textarea>
+                <div class="word-count" id="wc-e2w2">Word count: 0 (minimum 40)</div>
+
+                <div class="rubric">
+                    <strong>Official rubric:</strong><br>
+                    5 = very good task achievement, meaning very clear, grammar correct<br>
+                    4 = good, meaning almost always clear<br>
+                    3 = adequate, reasonably correct<br>
+                    2 = inadequate, sometimes unclear<br>
+                    1 = poor<br>
+                    0 = no attempt / irrelevant / copied
+                </div>
+
+                <div class="self-grade">
+                    <label><input type="radio" name="sge2w2" value="5">5</label>
+                    <label><input type="radio" name="sge2w2" value="4">4</label>
+                    <label><input type="radio" name="sge2w2" value="3">3</label>
+                    <label><input type="radio" name="sge2w2" value="2">2</label>
+                    <label><input type="radio" name="sge2w2" value="1">1</label>
+                    <label><input type="radio" name="sge2w2" value="0">0</label>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('eng2-7')">Calculate Writing Score ✅</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="../../js/utils.js"></script>
+<script src="../../js/test-english-unit2.js"></script>
+</body>
+</html>
