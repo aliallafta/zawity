@@ -1,64 +1,184 @@
-<!-- ================= LISTENING 2 ================= -->
-<div id="eng2-sec2" class="section">
-    <div class="result-banner" id="res-eng2-2"></div>
-    <h3>LISTENING 2 (Items 6–10) — 5 marks</h3>
+/* =========================================================
+   ENGLISH – Grade 5, Semester One, Afternoon Session (Unit 2)
+   Answers from official Marking Guide pages 9–12
+   All sections now auto-graded (Writing remains self-assessed).
+   ========================================================= */
 
-    <div class="audio-box">
-        <p class="audio-label">🎧 Audio — Listening 2</p>
-        <audio id="audio-eng2-2" controls preload="metadata">
-            <source src="../../audio/eng-unit2-listening.mp3" type="audio/mpeg">
-            Your browser does not support the audio element.
-        </audio>
-    </div>
+const ENG2_ANSWERS = {
+    // Listening 1
+    e2u1q1: 'E', e2u1q2: 'C', e2u1q3: 'B', e2u1q4: 'A', e2u1q5: 'F',
+    // Listening 2
+    e2u2q6: 'b', e2u2q7: 'a', e2u2q8: 'c', e2u2q9: 'b', e2u2q10: 'a',
+    // Vocabulary
+    e2u3q1: 'keyboard', e2u3q2: 'planet', e2u3q3: 'astronaut',
+    e2u3q4: 'wallet', e2u3q5: 'robot',
+    // Grammar
+    e2u4q6: 'than', e2u4q7: 'wrote', e2u4q8: 'which',
+    e2u4q9: 'goodat', e2u4q10: 'did',
+    // Reading 1
+    e2u5q1: 'D', e2u5q2: 'A', e2u5q3: 'E', e2u5q4: 'B', e2u5q5: 'C',
+    // Reading 2
+    e2u6q6: 'false', e2u6q7: 'true', e2u6q8: 'true',
+    e2u6q9: 'false', e2u6q10: 'true'
+};
 
-    <div class="instruction">
-        You will hear a dialogue between Ali and Fatima about visiting the Space Museum.
-    </div>
+// ---------- Selection ----------
+const selectedMCQ = {};
+document.querySelectorAll('.options-group').forEach(group => {
+    const qId = group.getAttribute('data-q');
+    group.querySelectorAll('.mcq-option').forEach(opt => {
+        opt.addEventListener('click', () => {
+            group.querySelectorAll('.mcq-option').forEach(o => o.classList.remove('selected'));
+            opt.classList.add('selected');
+            selectedMCQ[qId] = opt.getAttribute('data-val');
+        });
+    });
+});
 
-    <div class="question-block">
-        <div class="q-title">6. Fatima went on the school trip to the Space Museum ______.</div>
-        <div class="options-group" data-q="e2u2q6">
-            <div class="mcq-option" data-val="a">Last week</div>
-            <div class="mcq-option" data-val="b">yesterday</div>
-            <div class="mcq-option" data-val="c">Last month</div>
-        </div>
-    </div>
+// ---------- Auto MCQ check ----------
+function checkMCQ(qId) {
+    const correctVal = ENG2_ANSWERS[qId];
+    if (!correctVal) return false;
 
-    <div class="question-block">
-        <div class="q-title">7. At the museum, she saw a spacesuit and ______.</div>
-        <div class="options-group" data-q="e2u2q7">
-            <div class="mcq-option" data-val="a">planets</div>
-            <div class="mcq-option" data-val="b">stars</div>
-            <div class="mcq-option" data-val="c">a rocket</div>
-        </div>
-    </div>
+    const correctEl = document.querySelector(`[data-q="${qId}"] [data-val="${correctVal}"]`);
+    if (correctEl) correctEl.classList.add('correct');
 
-    <div class="question-block">
-        <div class="q-title">8. Astronauts sleep in ______.</div>
-        <div class="options-group" data-q="e2u2q8">
-            <div class="mcq-option" data-val="a">small beds</div>
-            <div class="mcq-option" data-val="b">floating rooms</div>
-            <div class="mcq-option" data-val="c">sleeping bags</div>
-        </div>
-    </div>
+    if (selectedMCQ[qId] === correctVal) return true;
 
-    <div class="question-block">
-        <div class="q-title">9. The museum opens from 9 am to ______.</div>
-        <div class="options-group" data-q="e2u2q9">
-            <div class="mcq-option" data-val="a">3 pm</div>
-            <div class="mcq-option" data-val="b">5 pm</div>
-            <div class="mcq-option" data-val="c">8 pm</div>
-        </div>
-    </div>
+    const selectedEl = document.querySelector(`[data-q="${qId}"] .selected`);
+    if (selectedEl) selectedEl.classList.add('wrong');
+    return false;
+}
 
-    <div class="question-block">
-        <div class="q-title">10. The ticket price for students is ______.</div>
-        <div class="options-group" data-q="e2u2q10">
-            <div class="mcq-option" data-val="a">one rial</div>
-            <div class="mcq-option" data-val="b">two rials</div>
-            <div class="mcq-option" data-val="c">free</div>
-        </div>
-    </div>
+function showResult(section, score, total) {
+    const banner = document.getElementById('res-' + section);
+    if (!banner) return;
+    banner.style.display = 'block';
+    banner.innerText = `Score: ${score} / ${total}`;
+    banner.style.background =
+        score === total ? '#2ECC71' :
+        score >= total / 2 ? '#F39C12' : '#E74C3C';
+    window.scrollTo({ top: 100, behavior: 'smooth' });
+}
 
-    <button class="action-btn check" onclick="checkSection('eng2-2')">Check Listening 2 ✅</button>
-</div>
+// ---------- Word count ----------
+function updateWordCount(textareaId, counterId) {
+    const ta = document.getElementById(textareaId);
+    const counter = document.getElementById(counterId);
+    if (!ta || !counter) return 0;
+
+    const words = ta.value.trim().split(/\s+/).filter(w => w.length > 0).length;
+    counter.innerText = `Word count: ${words} (minimum 40)`;
+    counter.classList.toggle('ok', words >= 40);
+    return words;
+}
+
+window.addEventListener('load', () => {
+    const w1 = document.getElementById('eng2-w1');
+    const w2 = document.getElementById('eng2-w2');
+    if (w1) w1.addEventListener('input', () => updateWordCount('eng2-w1', 'wc-e2w1'));
+    if (w2) w2.addEventListener('input', () => updateWordCount('eng2-w2', 'wc-e2w2'));
+});
+
+// ---------- Audio segments (single MP3, both parts) ----------
+const AUDIO_SEGMENTS = {
+    'audio-eng2-1': { start: 0,   end: 120 },
+    'audio-eng2-2': { start: 120, end: null }
+};
+
+function setupAudioSegment(audioId, segment) {
+    const audio = document.getElementById(audioId);
+    if (!audio) return;
+
+    audio.addEventListener('loadedmetadata', () => {
+        audio.currentTime = segment.start;
+    });
+
+    audio.addEventListener('play', () => {
+        const t = audio.currentTime;
+        if (t < segment.start || (segment.end !== null && t >= segment.end)) {
+            audio.currentTime = segment.start;
+        }
+    });
+
+    if (segment.end !== null) {
+        audio.addEventListener('timeupdate', () => {
+            if (audio.currentTime >= segment.end) audio.pause();
+        });
+    }
+}
+
+window.addEventListener('load', () => {
+    Object.entries(AUDIO_SEGMENTS).forEach(([id, seg]) => setupAudioSegment(id, seg));
+});
+
+// ---------- Sections ----------
+function checkSection(section) {
+
+    // LISTENING 1 — AUTO
+    if (section === 'eng2-1') {
+        let score = 0;
+        ['e2u1q1','e2u1q2','e2u1q3','e2u1q4','e2u1q5'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-1', score, 5);
+    }
+
+    // LISTENING 2 — AUTO
+    if (section === 'eng2-2') {
+        let score = 0;
+        ['e2u2q6','e2u2q7','e2u2q8','e2u2q9','e2u2q10'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-2', score, 5);
+    }
+
+    // VOCABULARY — AUTO
+    if (section === 'eng2-3') {
+        let score = 0;
+        ['e2u3q1','e2u3q2','e2u3q3','e2u3q4','e2u3q5'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-3', score, 5);
+    }
+
+    // GRAMMAR — AUTO
+    if (section === 'eng2-4') {
+        let score = 0;
+        ['e2u4q6','e2u4q7','e2u4q8','e2u4q9','e2u4q10'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-4', score, 5);
+    }
+
+    // READING 1 — AUTO
+    if (section === 'eng2-5') {
+        let score = 0;
+        ['e2u5q1','e2u5q2','e2u5q3','e2u5q4','e2u5q5'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-5', score, 5);
+    }
+
+    // READING 2 — AUTO
+    if (section === 'eng2-6') {
+        let score = 0;
+        ['e2u6q6','e2u6q7','e2u6q8','e2u6q9','e2u6q10'].forEach(q => {
+            if (checkMCQ(q)) score++;
+        });
+        showResult('eng2-6', score, 5);
+    }
+
+    // WRITING — SELF-ASSESSED
+    if (section === 'eng2-7') {
+        updateWordCount('eng2-w1', 'wc-e2w1');
+        updateWordCount('eng2-w2', 'wc-e2w2');
+
+        let score = 0;
+        const g1 = document.querySelector('input[name="sge2w1"]:checked');
+        const g2 = document.querySelector('input[name="sge2w2"]:checked');
+        if (g1) score += parseInt(g1.value, 10);
+        if (g2) score += parseInt(g2.value, 10);
+        showResult('eng2-7', score, 10);
+    }
+}
