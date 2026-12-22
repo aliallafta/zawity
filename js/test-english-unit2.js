@@ -82,8 +82,8 @@ window.addEventListener('load', () => {
 
 // ---------- Audio segments (single MP3, both parts) ----------
 const AUDIO_SEGMENTS = {
-    'audio-eng2-1': { start: 0,   end: 120 },
-    'audio-eng2-2': { start: 120, end: null }
+    'audio-eng2-1': { start: 0,   end: null },
+    'audio-eng2-2': { start: 0, end: null }
 };
 
 function setupAudioSegment(audioId, segment) {
