@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>امتحان اللغة العربية - الدور الثاني</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/global.css">
+    <link rel="stylesheet" href="../../css/test.css">
+    <style>
+        .passage-box {
+            background: #FDFBF4; border-right: 5px solid #C9A961;
+            padding: 18px 20px; border-radius: 10px; line-height: 2.1;
+            font-size: 1.05rem; margin-bottom: 20px; text-align: justify;
+        }
+        .passage-box p { margin: 0 0 12px 0; }
+        .passage-box p:last-child { margin-bottom: 0; }
+        .poem-box {
+            background: #F7F4EF; border-radius: 10px; padding: 25px 15px;
+            text-align: center; margin: 15px 0; line-height: 2.4;
+            font-size: 1.1rem; font-weight: 700;
+        }
+        .poem-title {
+            color: #C9A961; font-size: 1.3rem; margin-bottom: 15px;
+            font-weight: 900;
+        }
+        .poem-line { padding: 6px 0; }
+        .underlined {
+            text-decoration: underline;
+            text-decoration-color: #E74C3C;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+            font-weight: bold; color: #C0392B;
+        }
+        .blank-highlight {
+            background: #FFF2CC; padding: 2px 10px;
+            border-radius: 4px; font-weight: bold;
+        }
+        .model-answer {
+            display: none; background: #E8F8F5; padding: 15px;
+            border-radius: 8px; border-right: 4px solid var(--correct);
+            margin-top: 10px;
+        }
+        .reveal-btn {
+            background: #F39C12; color: white; border: none;
+            padding: 10px 20px; border-radius: 8px; font-family: inherit;
+            font-weight: bold; cursor: pointer; margin-top: 10px; font-size: 1rem;
+        }
+        .reveal-btn:hover { background: #E67E22; }
+        .self-grade { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+        .self-grade label {
+            background: #F0F4F8; border: 2px solid #D1D9E6; border-radius: 8px;
+            padding: 6px 14px; cursor: pointer; font-weight: bold;
+        }
+        .self-grade input { margin-left: 5px; transform: scale(1.2); }
+        .note-self {
+            background: #FFF8E7; padding: 12px 15px; border-radius: 8px;
+            border-right: 4px solid #F39C12; margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="top-nav">
+        <a href="index.html" class="back-btn">⬅️ العودة للاختبارات</a>
+        <h1 class="page-title">امتحان اللغة العربية - الدور الثاني</h1>
+    </div>
+
+    <div class="worksheet-container">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="openTab('ar3-sec1', event)">1. النصوص القرائية</button>
+            <button class="tab-btn" onclick="openTab('ar3-sec2', event)">2. النصوص الأدبية</button>
+            <button class="tab-btn" onclick="openTab('ar3-sec3', event)">3. الحفظ</button>
+            <button class="tab-btn" onclick="openTab('ar3-sec4', event)">4. النحو والصرف</button>
+            <button class="tab-btn" onclick="openTab('ar3-sec5', event)">5. الإملاء والترقيم</button>
+        </div>
+
+        <!-- ==================== Q1: READING ==================== -->
+        <div id="ar3-sec1" class="section active">
+            <div class="result-banner" id="res-ar3-1"></div>
+            <h3>السؤال الأول: النصوص القرائية (10 درجات)</h3>
+
+            <div class="passage-box">
+                <p><strong>(1)</strong> تُعد الفروسية واحدة من الفنون التي نالت اهتماما كبيرا منذ العصور القديمة حتى العصر الحديث، وهي فن ركوب الخيل واستخدامها في الأعمال والأنشطة المختلفة. وقد ظهرت الفروسية في ثلاث مظاهر هي: ركوب الخيل والمسابقة عليه والرمي بالنّشاب واللعب بالرمح.</p>
+                <p><strong>(2)</strong> وكان للفروسية طابع مميز؛ فقد أكدت مجموعة من المثل الرفيعة والبطولات الحربية وقد نشأت نتيجة عوامل اجتماعية وحربية وأخلاقية. وقد ساعدت الصحراء في نشأة هذا الفن؛ نظرا للطبيعة القاسية للصحراء التي اكتسب العرب فيها الشجاعة والصبر والجرأة والإقدام.</p>
+                <p><strong>(3)</strong> وتنقسم الفروسية إلى فروسية العلم والبيان وفروسية الرمي والطعان، وهي بأنواع أربع: ركوب الخيل والرمي بالقوس والمطاعنة بالرماح والمداورة بالسيوف.</p>
+                <p><strong>(4)</strong> ولقد كان الفارس العربي ملازما للفرس، فكانت هناك صفات مهمة وجب أن تتوفر في هذا الفارس كالقوة الجسدية والعقلية ورجاحة العقل وقدرته على موازنة الأمور، والقوة في الشرف والخلق والحلم والصبر وكره الغدر والخديعة.</p>
+                <p><strong>(5)</strong> وقد قوي الشعور الوطني عند الفرسان بقيام الشعراء بتحفيز هؤلاء الفرسان؛ فجاءت قصائد عديدة تختص بها ومن أبرزها الحماسة التي كانت الأبرز في إظهار مناقب الفرسان العرب.</p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">١) اختر الإجابة الصحيحة:</div>
+
+                <p>أ) كلمة (المثل) الواردة في الفقرة الثانية تعني:</p>
+                <div class="options-group" data-q="ar3u1q1a">
+                    <div class="mcq-option" data-val="a">١- القدوات</div>
+                    <div class="mcq-option" data-val="b">٢- الاتجاهات</div>
+                    <div class="mcq-option" data-val="c">٣- المبادئ</div>
+                    <div class="mcq-option" data-val="d">٤- الأساسيات</div>
+                </div>
+
+                <p style="margin-top:15px;">ب) العلاقة بين جملة (بقيام الشعراء بتحفيز هؤلاء الفرسان) بالجملة التي قبلها في الفقرة الخامسة هي:</p>
+                <div class="options-group" data-q="ar3u1q1b">
+                    <div class="mcq-option" data-val="a">١- سبب ونتيجة</div>
+                    <div class="mcq-option" data-val="b">٢- تفسيرية</div>
+                    <div class="mcq-option" data-val="c">٣- تفصيل بعد إجمال</div>
+                    <div class="mcq-option" data-val="d">٤- إجمال بعد تفصيل</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٢) حدد رقم الفقرة المناسبة لكل فكرة:</div>
+                <table>
+                    <tr><th>م</th><th>الفكرة</th><th>رقم الفقرة</th></tr>
+                    <tr>
+                        <td>١</td>
+                        <td>ارتباط الفارس الوثيق بفرسه.</td>
+                        <td><input type="text" class="inline-input" id="ar3u1q2a" placeholder="..."></td>
+                    </tr>
+                    <tr>
+                        <td>٢</td>
+                        <td>تحفيز الشعراء للفرسان.</td>
+                        <td><input type="text" class="inline-input" id="ar3u1q2b" placeholder="..."></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٣) ظهرت الفروسية لدى العرب في عدة مظاهر. اكتب اثنين منها.</div>
+                <p>١- <input type="text" class="inline-input wide" id="ar3u1q3a" placeholder="..."></p>
+                <p style="margin-top:10px;">٢- <input type="text" class="inline-input wide" id="ar3u1q3b" placeholder="..."></p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٤) حتى يصبح الإنسان فارساً متمرساً وجب أن تتوافر فيه مجموعة من الصفات. حدد صفتين منها:</div>
+                <p>أ- <input type="text" class="inline-input wide" id="ar3u1q4a" placeholder="..."></p>
+                <p style="margin-top:10px;">ب- <input type="text" class="inline-input wide" id="ar3u1q4b" placeholder="..."></p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٥) أ- هناك من يرى أن الفروسية لم يعد لها أهمية مع وجود المركبات ووسائل النقل المختلفة. كيف تبين لمثل هؤلاء أهمية الارتباط بالخيل وتعلم الفروسية؟</div>
+                <textarea class="inline-input" id="ar3u1q5a" style="width:100%;height:70px;text-align:right;" placeholder="اكتب إجابتك..."></textarea>
+
+                <p style="margin-top:12px;">ب- اكتب مقترحاً واحداً للحفاظ على رياضة الفروسية:</p>
+                <textarea class="inline-input" id="ar3u1q5b" style="width:100%;height:60px;text-align:right;" placeholder="اكتب مقترحك..."></textarea>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('ar3-1')">تصحيح السؤال الأول ✅</button>
+        </div>
+
+        <!-- ==================== Q2: LITERARY ==================== -->
+        <div id="ar3-sec2" class="section">
+            <div class="result-banner" id="res-ar3-2"></div>
+            <h3>السؤال الثاني: النصوص الأدبية (10 درجات)</h3>
+
+            <div class="poem-box">
+                <div class="poem-title">عمان في سجل الدهر — للشاعر عبدالله بن علي الخليلي</div>
+                <div class="poem-line">١- إذ وفدنا قبل أن تبلغنا / دعوة المختار خير المرسلين</div>
+                <div class="poem-line">٢- فلنا الفضل الذي قام به / مازن الطائي سعياً لا يلين</div>
+                <div class="poem-line">٣- ثم وافى بكتاب المصطفى / عمرو يدعونا فكنا الأرشدين</div>
+                <div class="poem-line">٤- إذ قراه ابنا الجلندى طاعةً / وهما إذ ذاك فوق المالكين</div>
+                <div class="poem-line">٥- لما قبض المختار لم ننقض عُرى / لم نتريث أن وفدنا مسرعين</div>
+                <div class="poem-line">٦- قصدنا خليف المصطفى / ثاني اثنين على الحق المبين</div>
+                <div class="poem-line">٧- [صدر البيت] / ودفعنا عن رضى حقاً متين</div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">١) اختر الإجابة الصحيحة:</div>
+
+                <p>أ) (لما قبض المختار) دلالة العبارة السابقة هي:</p>
+                <div class="options-group" data-q="ar3u2q1a">
+                    <div class="mcq-option" data-val="a">١- المرض</div>
+                    <div class="mcq-option" data-val="b">٢- الوفاة</div>
+                    <div class="mcq-option" data-val="c">٣- الحزن</div>
+                    <div class="mcq-option" data-val="d">٤- التحسر</div>
+                </div>
+
+                <p style="margin-top:15px;">ب) (خليف المصطفى) التركيب يشير إلى:</p>
+                <div class="options-group" data-q="ar3u2q1b">
+                    <div class="mcq-option" data-val="a">١- أبي بكر الصديق</div>
+                    <div class="mcq-option" data-val="b">٢- عمر بن الخطاب</div>
+                    <div class="mcq-option" data-val="c">٣- عثمان بن عفان</div>
+                    <div class="mcq-option" data-val="d">٤- علي بن أبي طالب</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٢) وضّح الصورة الجمالية في (لم ننقض عرى):</div>
+                <textarea class="inline-input" id="ar3u2q2" style="width:100%;height:70px;text-align:right;" placeholder="اشرح الصورة..."></textarea>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٣) اشتملت الأبيات السابقة على شخصيات لعبت دوراً في الدعوة بعمان. حدد الشخصية ودورها:</div>
+                <table>
+                    <tr><th>م</th><th>الشخصية</th><th>الدور الذي أدته</th></tr>
+                    <tr>
+                        <td>١</td>
+                        <td>عمرو بن العاص</td>
+                        <td><input type="text" class="inline-input wide" id="ar3u2q3a" placeholder="..."></td>
+                    </tr>
+                    <tr>
+                        <td>٢</td>
+                        <td><input type="text" class="inline-input wide" id="ar3u2q3b" placeholder="..."></td>
+                        <td>وافقا على الدعوة للإسلام في عمان</td>
+                    </tr>
+                    <tr>
+                        <td>٣</td>
+                        <td>مازن بن غضوبة</td>
+                        <td><input type="text" class="inline-input wide" id="ar3u2q3c" placeholder="..."></td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٤) لم ينثن العمانيون عن الإسلام حتى بعد وفاة الرسول عليه الصلاة والسلام. حدد رقم البيت الذي يشير إلى ذلك:</div>
+                <input type="text" class="inline-input" id="ar3u2q4" placeholder="...">
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٥) عند وفاة الرسول لم يتباطأ العمانيون في اللحاق بخليفة رسول الله. استخرج من البيت الخامس ما يدل على هذا المعنى:</div>
+                <input type="text" class="inline-input wide" id="ar3u2q5" placeholder="...">
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٦) ورد في البيت الأول والسادس ما يدل على أن الشاعر متأثر بالقرآن الكريم. دلل على ذلك بمثالين:</div>
+                <p>أ- <input type="text" class="inline-input wide" id="ar3u2q6a" placeholder="..."></p>
+                <p style="margin-top:10px;">ب- <input type="text" class="inline-input wide" id="ar3u2q6b" placeholder="..."></p>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('ar3-2')">تصحيح السؤال الثاني ✅</button>
+        </div>
+
+        <!-- ==================== Q3: MEMORIZATION ==================== -->
+        <div id="ar3-sec3" class="section">
+            <div class="result-banner" id="res-ar3-3"></div>
+            <h3>السؤال الثالث: الحفظ (درجتان)</h3>
+
+            <div class="note-self">
+                ✍️ هذا السؤال يعتمد على الحفظ. اكتب التكملة من ذاكرتك ثم اضغط "أظهر الإجابة النموذجية" لتقييم نفسك.
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">اكتب مما تحفظ من نص (سرّ الوجود) تكملة المقطع الآتي مرتّباً:</div>
+                <div class="poem-box" style="font-size:1.1rem;">
+                    <div class="poem-line">قيمةٌ بين الملا ... ما للكسل ...</div>
+                    <div class="poem-line">...... ... ......</div>
+                    <div class="poem-line">...... ... ......</div>
+                    <div class="poem-line">أن نعملا</div>
+                </div>
+
+                <p>الشطر الأول: <input type="text" class="inline-input" id="ar3u3a" style="width:100%;" placeholder="اكتب الشطر الأول..."></p>
+                <p style="margin-top:10px;">الشطر الثاني: <input type="text" class="inline-input" id="ar3u3b" style="width:100%;" placeholder="اكتب الشطر الثاني..."></p>
+
+                <button class="reveal-btn" onclick="toggleAnswer('model-ar3u3')">📖 أظهر الإجابة النموذجية</button>
+                <div class="model-answer" id="model-ar3u3">
+                    <div class="poem-box" style="background:#fff;font-size:1.1rem;">
+                        <div class="poem-line">ولا الخمول سُلَّمٌ إلى العلا</div>
+                        <div class="poem-line">تبني الأمم خيرَ السِّيَم</div>
+                    </div>
+                </div>
+
+                <p style="margin-top:15px;"><strong>درجتي (من 2):</strong></p>
+                <div class="self-grade">
+                    <label><input type="radio" name="sg-ar3u3" value="2">2 (كلاهما)</label>
+                    <label><input type="radio" name="sg-ar3u3" value="1">1 (شطر واحد)</label>
+                    <label><input type="radio" name="sg-ar3u3" value="0">0</label>
+                </div>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('ar3-3')">احتساب درجة السؤال الثالث ✅</button>
+        </div>
+
+        <!-- ==================== Q4: GRAMMAR ==================== -->
+        <div id="ar3-sec4" class="section">
+            <div class="result-banner" id="res-ar3-4"></div>
+            <h3>السؤال الرابع: النحو والصرف (10 درجات)</h3>
+
+            <div class="passage-box" style="background:#F0F7FF;border-right-color:#4A90E2;">
+                يا بُنَيَّ: <span class="underlined">العلم</span> حق مشروع لكل إنسان، فلا يغرنك الكسول عن طلبه والمتخاذل عن نيله؛ فالحياة جميلة بالعلم والعلم يحيي <span class="underlined">قلوب</span> الميتين وينير الدرب ويرفع المرء وتقدم به الأمة ويرتفع شأنها بين الأمم. فكن حريصاً على المسابقة في طلب العلم متى استطعت إلى ذلك سبيلا.
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">١) استخرج من الفقرة:</div>
+                <p>أ- حرف جرّ: <input type="text" class="inline-input wide" id="ar3u4q1a" placeholder="..."></p>
+                <p style="margin-top:10px;">ب- اسماً مبنيّاً: <input type="text" class="inline-input wide" id="ar3u4q1b" placeholder="..."></p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٢) أعرب ما تحته خطّ في الفقرة السابقة:</div>
+                <p>- العلم: <input type="text" class="inline-input" id="ar3u4q2a" style="width:100%;" placeholder="..."></p>
+                <p style="margin-top:10px;">- قلوب: <input type="text" class="inline-input" id="ar3u4q2b" style="width:100%;" placeholder="..."></p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٣) اختر الضبط الصحيح للكلمة التي تحتها خط:</div>
+
+                <p>أ) الصدقة باب من أبواب الخير. تضبط كلمة (باب) ب:</p>
+                <div class="options-group" data-q="ar3u4q3a">
+                    <div class="mcq-option" data-val="a">١- تنوين الفتح</div>
+                    <div class="mcq-option" data-val="b">٢- تنوين الضم</div>
+                    <div class="mcq-option" data-val="c">٣- الكسرة</div>
+                    <div class="mcq-option" data-val="d">٤- الفتحة</div>
+                </div>
+
+                <p style="margin-top:15px;">ب) الأمانة نعمة عظيمة. تضبط كلمة (الأمانة) ب:</p>
+                <div class="options-group" data-q="ar3u4q3b">
+                    <div class="mcq-option" data-val="a">١- الضمة</div>
+                    <div class="mcq-option" data-val="b">٢- الفتحة</div>
+                    <div class="mcq-option" data-val="c">٣- تنوين الكسرة</div>
+                    <div class="mcq-option" data-val="d">٤- تنوين الضم</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٤) اختر الإجابة الصحيحة:</div>
+
+                <p>أ) الجملة التي تحوي فاعلاً مبنيّاً من الجمل الآتية هي:</p>
+                <div class="options-group" data-q="ar3u4q4a">
+                    <div class="mcq-option" data-val="a">١- سار الأبناء سيرة الآباء</div>
+                    <div class="mcq-option" data-val="b">٢- يجتهد المثابر دائماً</div>
+                    <div class="mcq-option" data-val="c">٣- جاء هذا البطل</div>
+                    <div class="mcq-option" data-val="d">٤- حرر المجاهدون أرضهم</div>
+                </div>
+
+                <p style="margin-top:15px;">ب) يكون المفعول به في الجملة الفعلية:</p>
+                <div class="options-group" data-q="ar3u4q4b">
+                    <div class="mcq-option" data-val="a">١- اسماً مرفوعاً</div>
+                    <div class="mcq-option" data-val="b">٢- اسماً منصوباً</div>
+                    <div class="mcq-option" data-val="c">٣- اسماً مجروراً</div>
+                    <div class="mcq-option" data-val="d">٤- اسماً مجزوماً</div>
+                </div>
+
+                <p style="margin-top:15px;">ج) (الهداية من الله نعمة عظيمة للإنسان) الكلمة المبنية هي:</p>
+                <div class="options-group" data-q="ar3u4q4c">
+                    <div class="mcq-option" data-val="a">١- الله</div>
+                    <div class="mcq-option" data-val="b">٢- من</div>
+                    <div class="mcq-option" data-val="c">٣- الهداية</div>
+                    <div class="mcq-option" data-val="d">٤- نعمة</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٥) حدد الفاعل في الآية الآتية: ((إذا وقعت الواقعة))</div>
+                <input type="text" class="inline-input wide" id="ar3u4q5" placeholder="...">
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٦) صحح الخطأ النحوي الوارد في الجملة الآتية:</div>
+                <table>
+                    <tr><th>الجملة</th><th>الصواب</th></tr>
+                    <tr>
+                        <td>لا تكسلُ عن طلب العلم.</td>
+                        <td><input type="text" class="inline-input wide" id="ar3u4q6" placeholder="..."></td>
+                    </tr>
+                </table>
+                <p style="font-size:0.9rem;color:#718096;margin-top:8px;">
+                    <em>إشارة:</em> الفعل المضارع بعد (لا الناهية) يكون مجزوماً.
+                </p>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('ar3-4')">تصحيح السؤال الرابع ✅</button>
+        </div>
+
+        <!-- ==================== Q5: SPELLING ==================== -->
+        <div id="ar3-sec5" class="section">
+            <div class="result-banner" id="res-ar3-5"></div>
+            <h3>السؤال الخامس: الإملاء والترقيم (8 درجات)</h3>
+
+            <div class="passage-box" style="background:#F0F7FF;border-right-color:#4A90E2;">
+                الإمام ناصر بن مرشد شخصية عمانية سياسية تاريخية <span class="blank-highlight">( <input type="text" class="inline-input" id="ar3u5q1a" style="width:40px;font-size:1.1rem;text-align:center;" placeholder=""> )</span> استطاع بتوفيق الله وحكمته توحيد البلاد وطرد البرتغاليين منها وملاحقتهم عبر السنوات حتى تم إبعادهم عن الجزيرة العربية. فحريّ بك أيها العماني أن تحافظ على وطنك وتكون سداً منيعاً؛ فأنت ابن لقادة عظماء <span class="blank-highlight">( <input type="text" class="inline-input" id="ar3u5q1b" style="width:40px;font-size:1.1rem;text-align:center;" placeholder=""> )</span>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">١) ضع علامة الترقيم المناسبة بين القوسين في الفقرة السابقة (أعلاه).</div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٢) استخرج من الفقرة السابقة:</div>
+                <p>أ- كلمة بها همزة محذوفة: <input type="text" class="inline-input wide" id="ar3u5q2a" placeholder="..."></p>
+                <p style="margin-top:10px;">ب- كلمة بدأت بهمزة قطع: <input type="text" class="inline-input wide" id="ar3u5q2b" placeholder="..."></p>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٣) تخير الإجابة الصحيحة:</div>
+
+                <p>أ) ...... المقفع كاتب عاش في العصر العباسي.</p>
+                <div class="options-group" data-q="ar3u5q3a">
+                    <div class="mcq-option" data-val="a">١- بن</div>
+                    <div class="mcq-option" data-val="b">٢- ابن</div>
+                    <div class="mcq-option" data-val="c">٣- إبن</div>
+                    <div class="mcq-option" data-val="d">٤- أبني</div>
+                </div>
+
+                <p style="margin-top:15px;">ب) (إنّ أجمل ما في الصداقة الحب والتعاون الصادق). همزة القطع المفتوحة في العبارة السابقة:</p>
+                <div class="options-group" data-q="ar3u5q3b">
+                    <div class="mcq-option" data-val="a">١- أجمل</div>
+                    <div class="mcq-option" data-val="b">٢- الصداقة</div>
+                    <div class="mcq-option" data-val="c">٣- إنّ</div>
+                    <div class="mcq-option" data-val="d">٤- الصادق</div>
+                </div>
+
+                <p style="margin-top:15px;">ج) ...... الشر بالخير. الكلمة التي نضعها في الفراغ:</p>
+                <div class="options-group" data-q="ar3u5q3c">
+                    <div class="mcq-option" data-val="a">١- ادفع</div>
+                    <div class="mcq-option" data-val="b">٢- أدفع</div>
+                    <div class="mcq-option" data-val="c">٣- آدفع</div>
+                    <div class="mcq-option" data-val="d">٤- إدفع</div>
+                </div>
+            </div>
+
+            <div class="question-block">
+                <div class="q-title">٤) صوّب الخطأ في الجملة الآتية مع ذكر السبب:</div>
+                <table>
+                    <tr><th>الجملة</th><th>الصواب</th><th>السبب</th></tr>
+                    <tr>
+                        <td>العالم نور الدين السالمي هو عبدالله ابن محمد.</td>
+                        <td><input type="text" class="inline-input" id="ar3u5q4_correct" placeholder="..."></td>
+                        <td><input type="text" class="inline-input wide" id="ar3u5q4_reason" placeholder="..."></td>
+                    </tr>
+                </table>
+            </div>
+
+            <button class="action-btn check" onclick="checkSection('ar3-5')">تصحيح السؤال الخامس ✅</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="../../js/utils.js"></script>
+<script src="../../js/test-arabic-unit3.js"></script>
+</body>
+</html>
