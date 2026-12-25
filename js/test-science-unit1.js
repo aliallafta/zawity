@@ -190,7 +190,7 @@ function checkSection(section) {
         ])) score++;
 
         if (checkInput('s1q4a', 15)) score++;
-        if (checkMCQ('s1q4b', 'd')) score++; // CORRECTED: official answer is D
+        if (checkMCQ('s1q4b', 'c')) score++; // CORRECTED: official answer is D
         if (checkInput('s1q4c', 5)) score++;
 
         // Q5 official: لتنمو جيداً أو لصنع الغذاء بداخل أوراقها
